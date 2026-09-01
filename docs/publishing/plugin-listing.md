@@ -39,7 +39,7 @@ Productivity
 Short description:
 
 ```text
-Clearer agent interactions.
+Cognitive clarity for agents
 ```
 
 Long description:
@@ -123,9 +123,9 @@ assets/logo.png
 ## Starter Prompts
 
 ```text
-Clarify this instruction before acting.
-Rewrite this output for readability.
-Explain this error without losing technical details.
+Clarify this messy instruction safely.
+Explain this error and preserve exact tokens.
+Turn this dense task into ordered next steps.
 ```
 
 ## Positive Test Cases

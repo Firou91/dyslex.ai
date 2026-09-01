@@ -14,7 +14,7 @@ test("Codex plugin manifest is plugin-first and version-aligned", async () => {
     version: string;
     license: string;
     skills: string;
-    interface: { displayName: string; defaultPrompt: string[] };
+    interface: { displayName: string; shortDescription: string; defaultPrompt: string[] };
   }>("./.codex-plugin/plugin.json");
 
   assert.equal(manifest.name, "dyslex-ai");
@@ -22,7 +22,11 @@ test("Codex plugin manifest is plugin-first and version-aligned", async () => {
   assert.equal(manifest.license, pkg.license);
   assert.equal(manifest.skills, "./skills/");
   assert.equal(manifest.interface.displayName, "Dyslex.ai");
+  assert.ok(manifest.interface.shortDescription.length <= 30);
   assert.ok(manifest.interface.defaultPrompt.length > 0);
+  for (const prompt of manifest.interface.defaultPrompt) {
+    assert.ok(prompt.length <= 128, prompt);
+  }
 });
 
 test("host adapters are plugin-first", async () => {

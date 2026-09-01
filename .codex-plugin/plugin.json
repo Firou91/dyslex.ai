@@ -21,7 +21,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Dyslex.ai",
-    "shortDescription": "Cognitive accessibility for agents.",
+    "shortDescription": "Cognitive clarity for agents",
     "longDescription": "Dyslex.ai packages evidence-aware cognitive accessibility skills for AI agents. It requires Superpowers to be installed and loaded before use. The skills help agents reconstruct intent from imperfect wording, manage cognitive load, preserve technical tokens, explain errors and diffs, and keep interaction state clear without claiming medical diagnosis or treatment.",
     "developerName": "Firou",
     "category": "Productivity",
@@ -33,9 +33,9 @@
     ],
     "websiteURL": "https://github.com/Firou91/dyslex.ai",
     "defaultPrompt": [
-      "Clarify this instruction before acting.",
-      "Rewrite this output for readability.",
-      "Explain this error without losing technical details."
+      "Clarify this messy instruction safely.",
+      "Explain this error and preserve exact tokens.",
+      "Turn this dense task into ordered next steps."
     ],
     "brandColor": "#2563EB",
     "composerIcon": "./assets/icon.png",

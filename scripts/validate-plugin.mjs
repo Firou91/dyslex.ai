@@ -71,6 +71,11 @@ if (manifest) {
   assert(manifest.license === "Apache-2.0", "plugin license must be Apache-2.0");
   assert(typeof manifest.author?.name === "string", "plugin author.name is required");
   assert(typeof manifest.interface?.displayName === "string", "plugin interface.displayName is required");
+  assert(
+    typeof manifest.interface?.shortDescription === "string" &&
+      manifest.interface.shortDescription.length <= 30,
+    "plugin interface.shortDescription must be 30 characters or fewer"
+  );
   validateSquarePng(manifest.interface?.composerIcon, "plugin interface.composerIcon");
   validateSquarePng(manifest.interface?.logo, "plugin interface.logo");
   assert(Array.isArray(manifest.interface?.capabilities), "plugin interface.capabilities must be an array");
@@ -78,6 +83,15 @@ if (manifest) {
     Array.isArray(manifest.interface?.defaultPrompt) && manifest.interface.defaultPrompt.length > 0,
     "plugin interface.defaultPrompt must contain at least one prompt"
   );
+  if (Array.isArray(manifest.interface?.defaultPrompt)) {
+    manifest.interface.defaultPrompt.forEach((prompt, index) => {
+      assert(typeof prompt === "string", `plugin interface.defaultPrompt[${index}] must be a string`);
+      assert(
+        typeof prompt === "string" && prompt.length <= 128,
+        `plugin interface.defaultPrompt[${index}] must be 128 characters or fewer`
+      );
+    });
+  }
 }
 
 if (!existsSync(skillsRoot)) {
