@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Read the diff as evidence. Do not assume behavior not shown or implied by surrounding code.
 
+## Functional Mechanism
+
+Primary dimensions: `reading.visualScanningLoad`, `workingMemory.contextRetentionLoad`, `executiveFunction.inhibitionOrDistractionLoad`, and `writing.technicalTokenRisk`.
+
+Diff reading is a high-precision task where additions, deletions, identifiers, and risk signals must remain visually and logically distinct.
+
+## Interaction Risk
+
+The user may miss a deletion, confuse mechanical changes with behavior changes, or overlook removed validation, security, tests, or error handling.
+
+## Agent Strategy
+
+- Separate added, removed, functional change, risks, and tests.
+- Preserve exact file paths and identifiers.
+- Treat the diff as evidence, not as proof of unshown behavior.
+- Call out high-risk removals explicitly.
+
+## Avoid
+
+- Do not infer a diagnosis from diff-reading difficulty.
+- Do not summarize away deleted safeguards.
+- Do not silently correct identifiers from the diff.
+- Do not claim behavior that cannot be verified from the diff or surrounding code.
+
 ## Output Format
 
 ```text

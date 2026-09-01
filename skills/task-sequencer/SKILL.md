@@ -19,6 +19,31 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Turn an objective into manageable steps.
 
+## Functional Mechanism
+
+Primary dimensions: `workingMemory.multiStepInstructionLoad`, `workingMemory.contextRetentionLoad`, `executiveFunction.sequencingLoad`, `executiveFunction.planningLoad`, and `executiveFunction.decisionLoad`.
+
+Sequencing externalizes task order, dependencies, verification, and the current action so the user does not need to hold the whole procedure in memory.
+
+## Interaction Risk
+
+The user may mix step order, lose the current objective, skip a prerequisite, or miss the expected result of a command.
+
+## Agent Strategy
+
+- Keep each task tied to one observable outcome.
+- Name dependencies before action.
+- Include the verification and expected result for each task.
+- End with one next action.
+- Separate completed work from remaining work when resuming.
+
+## Avoid
+
+- Do not create diagnosis-based task modes.
+- Do not produce a long checklist when the user needs only the next step.
+- Do not repeat the entire plan unnecessarily after every update.
+- Do not hide dependency or verification steps.
+
 ## Task Format
 
 ```text

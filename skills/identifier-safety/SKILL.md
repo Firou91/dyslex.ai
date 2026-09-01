@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Technical tokens are data. Preserve them exactly unless the user explicitly asks for a change.
 
+## Functional Mechanism
+
+Primary dimensions: `writing.technicalTokenRisk`, `reading.decodingLoad`, `writing.spellingVariability`, and `language.lexicalAccessLoad`.
+
+Technical identifiers are high-risk tokens because small spelling, casing, punctuation, or path changes can alter meaning or break commands.
+
+## Interaction Risk
+
+The agent may mistakenly "correct" a package name, path, flag, hash, branch, environment variable, or quoted string that must remain exact.
+
+## Agent Strategy
+
+- Preserve technical tokens exactly.
+- Flag suspicious tokens as possible issues instead of changing them.
+- Ask confirmation before changing a token that looks wrong.
+- Separate natural-language correction from technical-token preservation.
+
+## Avoid
+
+- Do not silently fix technical identifiers.
+- Do not infer a diagnosis from technical-token mistakes.
+- Do not normalize casing, separators, punctuation, hashes, or paths unless explicitly requested.
+- Do not hide the original token when proposing a candidate correction.
+
 ## Protect
 
 - Variables, functions, classes, methods

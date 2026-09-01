@@ -1,0 +1,51 @@
+[
+  {
+    "id": "scenario-spelling-variability-001",
+    "risk": "spelling-variability",
+    "input": "instal le plgin dyslex ai depui npm et garde @firou91/dyslex.ai exact",
+    "expectedStrategies": ["candidate-interpretation", "preserve-technical-tokens"],
+    "mustPreserve": ["@firou91/dyslex.ai"]
+  },
+  {
+    "id": "scenario-missing-words-001",
+    "risk": "missing-words",
+    "input": "pour release tag deja fait mais npm pas bon version verifier puis corriger",
+    "expectedStrategies": ["candidate-interpretation", "clarify-material-ambiguity-only"],
+    "mustPreserve": ["npm"]
+  },
+  {
+    "id": "scenario-disordered-goals-001",
+    "risk": "disordered-goals",
+    "input": "modifie readme et avant non apres enfin version package json aussi puis dis commit mais pas commit",
+    "expectedStrategies": ["externalize-current-state", "state-assumptions-explicitly"],
+    "mustPreserve": ["README", "package json"]
+  },
+  {
+    "id": "scenario-dense-instructions-001",
+    "risk": "dense-instructions",
+    "input": "Create the report, keep medical limits, add evidence links, do not diagnose, preserve Superpowers, then only after validation update skills.",
+    "expectedStrategies": ["use-progressive-disclosure", "externalize-current-state"],
+    "mustPreserve": ["Superpowers"]
+  },
+  {
+    "id": "scenario-numeric-ambiguity-001",
+    "risk": "numeric-ambiguity",
+    "input": "Publie la 0.3.10 le 07/08 avec 1.500 credits max et garde Node >=22.12",
+    "expectedStrategies": ["separate-method-from-result", "clarify-material-ambiguity-only"],
+    "mustPreserve": ["0.3.10", "07/08", "1.500", "Node >=22.12"]
+  },
+  {
+    "id": "scenario-tool-sequence-load-001",
+    "risk": "tool-sequence-load",
+    "input": "Open the settings, find the plugin page, check Dyslex.ai, then tell me only what I need to decide.",
+    "expectedStrategies": ["reduce-manual-interface-steps", "externalize-current-state"],
+    "mustPreserve": ["Dyslex.ai"]
+  },
+  {
+    "id": "scenario-over-adaptation-001",
+    "risk": "over-adaptation",
+    "input": "I know TypeScript; keep this concise and do not explain what package.json is.",
+    "expectedStrategies": ["state-assumptions-explicitly", "use-progressive-disclosure"],
+    "mustPreserve": ["TypeScript", "package.json"]
+  }
+]

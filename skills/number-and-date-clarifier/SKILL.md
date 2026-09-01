@@ -19,6 +19,31 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Make numeric meaning explicit before acting on ambiguous values.
 
+## Functional Mechanism
+
+Primary dimensions: `numericalProcessing.quantityInterpretationLoad`, `numericalProcessing.unitConversionLoad`, `numericalProcessing.dateTimeAmbiguityLoad`, `numericalProcessing.tabularDataLoad`, and `workingMemory.simultaneousInformationLoad`.
+
+Numerical and date information can become risky when notation, units, locale conventions, or intermediate calculation steps are implicit.
+
+## Interaction Risk
+
+The user or agent may choose the wrong date order, decimal separator, unit, software version, percentage, price, duration, or table value.
+
+## Agent Strategy
+
+- Make units and date order explicit.
+- Separate method from result for calculations.
+- Keep original values visible when asking for clarification.
+- Ask only when the ambiguity changes the action or answer.
+- Use absolute dates when resolving relative dates.
+
+## Avoid
+
+- Do not infer dyscalculia from a numeric mistake.
+- Do not silently convert locale-dependent values.
+- Do not hide the original number after resolving it.
+- Do not ask for clarification when context already resolves the value safely.
+
 ## Check
 
 - Slash dates such as `07/08/2026`

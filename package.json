@@ -1,7 +1,7 @@
 {
   "name": "@firou91/dyslex.ai",
-  "version": "0.3.7",
-  "description": "Accessibility skills plugin for AI agents on top of Superpowers.",
+  "version": "0.3.8",
+  "description": "Evidence-aware cognitive accessibility skills plugin for AI agents on top of Superpowers.",
   "type": "module",
   "license": "Apache-2.0",
   "main": "./dist/src/cli/index.js",

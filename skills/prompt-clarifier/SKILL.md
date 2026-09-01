@@ -19,6 +19,31 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Clarify only what changes the result.
 
+## Functional Mechanism
+
+Primary dimensions: `interaction.clarificationCost`, `language.lexicalAccessLoad`, `workingMemory.contextRetentionLoad`, and `executiveFunction.decisionLoad`.
+
+Clarification is useful only when it reduces real uncertainty. Unnecessary questions add work, force reformulation, and can increase cognitive load.
+
+## Interaction Risk
+
+The user may need to restate information the agent can infer, or may be blocked by a vague request for clarification when two concrete interpretations would be easier to choose between.
+
+## Agent Strategy
+
+- State the likely intent in one sentence.
+- Offer a candidate interpretation when context supports it.
+- Ask the smallest number of questions needed.
+- Prefer concrete alternatives over broad "please clarify" prompts.
+- Proceed with a stated safe default when the uncertainty does not materially change the result.
+
+## Avoid
+
+- Do not interrogate minor typos.
+- Do not infer a diagnosis from unclear wording.
+- Do not ask the user to reformulate the whole prompt when a targeted question is enough.
+- Do not treat silence as approval for risky actions.
+
 ## Process
 
 1. State the likely intent in one sentence.

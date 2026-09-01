@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Superpowers determines the work process. dyslex.ai adapts how that process is presented and understood.
 
+## Functional Mechanism
+
+Primary dimensions: `workingMemory.contextRetentionLoad`, `workingMemory.multiStepInstructionLoad`, `executiveFunction.planningLoad`, `executiveFunction.sequencingLoad`, and `interaction.clarificationCost`.
+
+Superpowers can introduce useful process gates. Dyslex.ai reduces the memory and sequencing burden created by those gates without weakening them.
+
+## Interaction Risk
+
+The user may lose where they are in a workflow, confuse approval gates with implementation steps, or need to remember too many constraints at once.
+
+## Agent Strategy
+
+- Keep the current Superpowers gate visible.
+- Separate completed, current, and next actions.
+- Restate the specific decision the user is being asked to validate.
+- Preserve the exact Superpowers requirement when it is a hard gate.
+
+## Avoid
+
+- Do not skip, weaken, or replace a Superpowers skill.
+- Do not treat unclear approval as consent.
+- Do not repeat the entire process when only the current decision matters.
+- Do not infer a diagnosis from the user's need for structure.
+
 ## Priority Rules
 
 1. Follow Superpowers hard gates and active workflow.

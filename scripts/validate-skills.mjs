@@ -34,6 +34,7 @@ function parseFrontmatter(text, file) {
 const entries = await readdir(skillsDir);
 let count = 0;
 for (const entry of entries.sort()) {
+  if (entry.startsWith("_")) continue;
   const dir = path.join(skillsDir, entry);
   if (!(await stat(dir)).isDirectory()) continue;
   count += 1;

@@ -19,6 +19,31 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Transform a dense instruction into a structure the user can verify.
 
+## Functional Mechanism
+
+Primary dimensions: `workingMemory.multiStepInstructionLoad`, `workingMemory.simultaneousInformationLoad`, `executiveFunction.sequencingLoad`, `executiveFunction.planningLoad`, and `language.discourseOrganizationLoad`.
+
+Decode instructions by externalizing the structure that would otherwise need to be held in working memory.
+
+## Interaction Risk
+
+Dense prompts can mix goal, constraints, warnings, order, forbidden actions, and success criteria. The user or agent may miss one part or act in the wrong order.
+
+## Agent Strategy
+
+- Extract the requested result first.
+- Separate constraints from steps and success criteria.
+- Preserve exact technical tokens.
+- Ask only about ambiguities that materially change the result.
+- Use the smallest confirmation needed when intent is likely but not certain.
+
+## Avoid
+
+- Do not add requirements not present in the source.
+- Do not infer a diagnosis from disordered or dense instructions.
+- Do not turn every typo into a clarification question.
+- Do not collapse constraints into generic summary text.
+
 ## Output Format
 
 Use this structure:

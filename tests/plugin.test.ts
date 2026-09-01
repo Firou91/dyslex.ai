@@ -47,3 +47,19 @@ test("host adapters are plugin-first", async () => {
     assert.ok(adapter.checks?.includes("plugin-install"), entry.name);
   }
 });
+
+test("all skills expose cognitive interaction sections", async () => {
+  const skillDirs = (await readdir(path.join(process.cwd(), "skills"), { withFileTypes: true }))
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith("_"))
+    .map((entry) => entry.name);
+
+  assert.equal(skillDirs.length, 16);
+
+  for (const skill of skillDirs) {
+    const text = await readFile(path.join(process.cwd(), "skills", skill, "SKILL.md"), "utf8");
+    assert.match(text, /## Functional Mechanism/, skill);
+    assert.match(text, /## Interaction Risk/, skill);
+    assert.match(text, /## Agent Strategy/, skill);
+    assert.match(text, /## Avoid/, skill);
+  }
+});

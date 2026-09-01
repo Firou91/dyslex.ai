@@ -83,7 +83,9 @@ if (manifest) {
 if (!existsSync(skillsRoot)) {
   errors.push("skills directory is required");
 } else {
-  const skillDirs = readdirSync(skillsRoot, { withFileTypes: true }).filter((entry) => entry.isDirectory());
+  const skillDirs = readdirSync(skillsRoot, { withFileTypes: true }).filter(
+    (entry) => entry.isDirectory() && !entry.name.startsWith("_")
+  );
   assert(skillDirs.length === 16, `expected 16 skills, found ${skillDirs.length}`);
   for (const entry of skillDirs) {
     const skillFile = path.join(skillsRoot, entry.name, "SKILL.md");

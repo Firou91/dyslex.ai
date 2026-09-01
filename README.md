@@ -1,8 +1,8 @@
 # Dyslex.ai
 
-Dyslex.ai is an accessibility skills plugin for AI agents.
+Dyslex.ai is a cognitive accessibility skills plugin for AI agents.
 
-It helps agents make instructions, errors, diffs, terminal output, and long responses easier to read without losing technical detail. It is built for users who benefit from clearer structure, typo tolerance, ambiguity checks, and safer handling of technical tokens.
+It helps agents reduce friction across the human-AI interaction loop: expressing intent, reconstructing meaning from imperfect wording, preserving technical detail, managing cognitive load, and presenting the next action clearly.
 
 Dyslex.ai does not diagnose disability, provide medical advice, or claim medical benefit.
 
@@ -20,16 +20,27 @@ Dyslex.ai does not diagnose disability, provide medical advice, or claim medical
 
 ## How It Works
 
-Dyslex.ai is a skills-only plugin.
+Dyslex.ai is a skills-only plugin with an evidence-aware cognitive model.
 
 The plugin contributes reusable Agent Skills through:
 
 ```text
 .codex-plugin/plugin.json
 skills/
+src/cognitive/
 ```
 
-When a matching task appears, the agent can use the relevant skill to reshape the interaction. The goal is not to replace the agent's reasoning or Superpowers workflow. The goal is to make that workflow easier to follow, safer to resume, and harder to misread.
+When a matching task appears, the agent can use the relevant skill to reduce a specific functional friction. The project maps evidence-informed mechanisms to interaction risks, then to concrete agent behavior.
+
+```text
+scientific knowledge
+  -> functional model
+  -> interaction risk
+  -> adaptation strategy
+  -> skill behavior
+```
+
+The goal is not to replace the agent's reasoning or Superpowers workflow. The goal is to make that workflow easier to follow, safer to resume, and harder to misread.
 
 Every skill starts with a Superpowers gate. If Superpowers is missing or uncertain, the agent must stop and ask the user to install Superpowers before applying Dyslex.ai.
 
@@ -209,7 +220,7 @@ dyslexai doctor --verbose
 
 ## What's Inside
 
-Dyslex.ai currently includes 16 skills.
+Dyslex.ai currently includes 16 skills, plus a shared cognitive model for evidence, functional dimensions, and adaptation rules.
 
 ### Readability And Writing
 
@@ -241,19 +252,37 @@ Dyslex.ai currently includes 16 skills.
 
 ## Philosophy
 
-Dyslex.ai is built around a simple rule: accessibility should reduce cognitive load without reducing technical precision.
+Dyslex.ai is built around a simple rule: accessibility should reduce cognitive friction without reducing technical precision or user autonomy.
 
 That means:
 
+- adapt to functional needs, not diagnostic labels;
 - preserve exact technical tokens;
 - separate facts from assumptions;
 - ask fewer, better questions;
 - make success criteria explicit;
 - keep warnings and failures visible;
 - avoid medical claims;
+- avoid pseudo-neuroscience;
+- treat unsupported ideas as hypotheses or preferences;
 - respect Superpowers as the workflow authority.
 
 The project is not trying to make agents softer or less rigorous. It is trying to make rigorous work easier to read, resume, and verify.
+
+## Scientific Model
+
+The first research and architecture report is available in [DYSLEX.AI — Scientific Interaction Model](docs/research/scientific-interaction-model.md).
+
+The model avoids diagnosis-based modes. It uses functional dimensions such as:
+
+- working-memory load;
+- spelling variability;
+- lexical-access uncertainty;
+- reading-speed load;
+- numerical ambiguity;
+- sequencing and planning load;
+- interface and tool-action burden;
+- over-adaptation risk.
 
 ## Identity
 

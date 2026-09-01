@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Create a reliable reentry point. Do not invent missing decisions.
 
+## Functional Mechanism
+
+Primary dimensions: `workingMemory.contextRetentionLoad`, `workingMemory.simultaneousInformationLoad`, `executiveFunction.planningLoad`, and `executiveFunction.sequencingLoad`.
+
+Use the agent's memory of the conversation as external state so the user does not need to mentally reconstruct the whole task.
+
+## Interaction Risk
+
+After a pause, compaction, interruption, or task switch, the user may lose decisions, constraints, branch state, test results, or the next safe action.
+
+## Agent Strategy
+
+- Separate known facts from unknowns.
+- Keep `completed`, `remaining`, and `next single action` distinct.
+- Preserve exact branches, versions, paths, commands, errors, and decisions.
+- Mention only the context needed to resume safely.
+
+## Avoid
+
+- Do not invent missing decisions.
+- Do not infer a diagnosis from context loss.
+- Do not overwhelm the user with the full transcript when a short reentry point is enough.
+- Do not ask the user to restate information already available in context.
+
 ## Output Format
 
 ```text

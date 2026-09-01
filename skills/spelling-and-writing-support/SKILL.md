@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Help with writing while preserving the user's meaning and agency.
 
+## Functional Mechanism
+
+Primary dimensions: `writing.spellingVariability`, `writing.grammarOrMorphologyVariability`, `writing.compositionLoad`, `language.lexicalAccessLoad`, and `writing.technicalTokenRisk`.
+
+Writing support separates surface-form correction from intent, tone, and technical precision.
+
+## Interaction Risk
+
+The agent may overcorrect, change meaning, flatten tone, expose every mistake unnecessarily, or corrupt exact technical tokens.
+
+## Agent Strategy
+
+- Preserve meaning and agency.
+- Label uncertain interpretation when it matters.
+- Keep technical tokens unchanged unless explicitly asked.
+- Choose the requested correction mode and avoid adding unsolicited explanation.
+
+## Avoid
+
+- Do not infer a diagnosis from spelling, grammar, or phrasing.
+- Do not lower the user's assumed expertise.
+- Do not rewrite quoted strings, commands, package names, paths, or code unless requested.
+- Do not turn style preferences into correctness claims.
+
 ## Modes
 
 - `silent`: return the corrected text only.

@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Interpret the likely request without calling attention to every mistake.
 
+## Functional Mechanism
+
+Primary dimensions: `writing.spellingVariability`, `language.lexicalAccessLoad`, `language.discourseOrganizationLoad`, `workingMemory.contextRetentionLoad`, and `writing.technicalTokenRisk`.
+
+Surface form errors can coexist with a clear technical intention. The agent should reconstruct likely intent while preserving data that must remain exact.
+
+## Interaction Risk
+
+The agent may over-focus on spelling, miss the user's intended action, correct a technical token incorrectly, or ask for unnecessary reformulation.
+
+## Agent Strategy
+
+- Infer likely intent from context when safe.
+- Preserve paths, commands, package names, identifiers, URLs, numbers, and quoted text exactly.
+- Use candidate interpretation when wording is incomplete but direction is clear.
+- Ask a clarification only when two interpretations materially change the work.
+
+## Avoid
+
+- Do not publicly list every typo.
+- Do not infer a diagnosis from writing style.
+- Do not silently correct technical identifiers.
+- Do not reduce the assumed technical level because the prompt contains spelling or syntax errors.
+
 ## Process
 
 1. Identify the likely user goal.

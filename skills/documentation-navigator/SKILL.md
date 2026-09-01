@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Build a short reading path through large docs.
 
+## Functional Mechanism
+
+Primary dimensions: `reading.longTextLoad`, `reading.visualScanningLoad`, `workingMemory.contextRetentionLoad`, `executiveFunction.planningLoad`, and `language.abstractVocabularyLoad`.
+
+Documentation navigation reduces search load by separating required reading from optional context.
+
+## Interaction Risk
+
+Large docs can bury prerequisites, version-specific requirements, and required-vs-recommended distinctions across many sections.
+
+## Agent Strategy
+
+- Identify the minimum relevant sections first.
+- Separate prerequisites from optional reading.
+- Cite exact titles, anchors, files, or versioned locations.
+- Preserve uncertainty when documentation is stale or incomplete.
+
+## Avoid
+
+- Do not turn recommendations into requirements.
+- Do not infer a diagnosis from needing a reading path.
+- Do not ask the user to read a whole doc set when a focused path is enough.
+- Do not hide date-sensitive or version-sensitive context.
+
 ## Output
 
 ```text

@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Compare options with the same criteria so the decision is easy to scan.
 
+## Functional Mechanism
+
+Primary dimensions: `executiveFunction.decisionLoad`, `workingMemory.simultaneousInformationLoad`, `language.discourseOrganizationLoad`, and `interaction.overAdaptationRisk`.
+
+Stable comparison reduces the need to hold multiple option frames in memory at once.
+
+## Interaction Risk
+
+Unstructured pros and cons can make options hard to compare, especially when each option uses different criteria or hides the concrete consequence.
+
+## Agent Strategy
+
+- Compare each option against the same criteria.
+- State concrete consequences and assumptions.
+- Pick a recommendation when the user asks for one.
+- Name the main tradeoff without burying it in detail.
+
+## Avoid
+
+- Do not add irrelevant criteria.
+- Do not infer a diagnosis from decision difficulty.
+- Do not present a fake tie when one option is clearly better.
+- Do not flatten important risk differences.
+
 ## Format
 
 ```text

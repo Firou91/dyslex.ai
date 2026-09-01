@@ -19,6 +19,30 @@ Do not perform the requested dyslex.ai workflow until Superpowers is installed a
 
 Explain code by function, not by paraphrasing every line.
 
+## Functional Mechanism
+
+Primary dimensions: `workingMemory.simultaneousInformationLoad`, `language.abstractVocabularyLoad`, `executiveFunction.sequencingLoad`, and `writing.technicalTokenRisk`.
+
+Code explanations reduce load by grouping behavior into meaningful units while keeping exact identifiers available.
+
+## Interaction Risk
+
+Line-by-line paraphrase can overload memory, hide data flow, and make the user lose which identifier, side effect, or error path matters.
+
+## Agent Strategy
+
+- Explain behavior by responsibility and flow.
+- Keep identifiers exact.
+- Separate inputs, outputs, side effects, and possible errors.
+- Use examples only when they reduce ambiguity.
+
+## Avoid
+
+- Do not rename identifiers for readability.
+- Do not infer a diagnosis from needing code explained.
+- Do not replace precise code behavior with vague analogy.
+- Do not over-explain basics when the user's context shows expertise.
+
 ## Layers
 
 Use only the layers needed:
