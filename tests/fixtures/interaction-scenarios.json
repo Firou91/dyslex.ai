@@ -1,48 +1,55 @@
 [
   {
     "id": "scenario-spelling-variability-001",
+    "domain": "everyday",
     "risk": "spelling-variability",
-    "input": "instal le plgin dyslex ai depui npm et garde @firou91/dyslex.ai exact",
+    "input": "rite this mesage nicer: i cant come today sory i dont know how say",
     "expectedStrategies": ["candidate-interpretation", "preserve-technical-tokens"],
-    "mustPreserve": ["@firou91/dyslex.ai"]
+    "mustPreserve": []
   },
   {
     "id": "scenario-missing-words-001",
+    "domain": "administrative",
     "risk": "missing-words",
-    "input": "pour release tag deja fait mais npm pas bon version verifier puis corriger",
+    "input": "form send before 03/04 pay 1.500 but dont know date format or amount",
     "expectedStrategies": ["candidate-interpretation", "clarify-material-ambiguity-only"],
-    "mustPreserve": ["npm"]
+    "mustPreserve": ["03/04", "1.500"]
   },
   {
     "id": "scenario-disordered-goals-001",
+    "domain": "education",
     "risk": "disordered-goals",
-    "input": "modifie readme et avant non apres enfin version package json aussi puis dis commit mais pas commit",
+    "input": "essay friday sources teacher said intro too long quotes maybe 3 conclusion after no before",
     "expectedStrategies": ["externalize-current-state", "state-assumptions-explicitly"],
-    "mustPreserve": ["README", "package json"]
+    "mustPreserve": ["3"]
   },
   {
     "id": "scenario-dense-instructions-001",
+    "domain": "work",
     "risk": "dense-instructions",
-    "input": "Create the report, keep medical limits, add evidence links, do not diagnose, preserve Superpowers, then only after validation update skills.",
+    "input": "Reply to the client, be polite, explain delay, ask for deadline, dont promise Friday, keep the price at 1.500.",
     "expectedStrategies": ["use-progressive-disclosure", "externalize-current-state"],
-    "mustPreserve": ["Superpowers"]
+    "mustPreserve": ["Friday", "1.500"]
   },
   {
     "id": "scenario-numeric-ambiguity-001",
+    "domain": "health",
     "risk": "numeric-ambiguity",
-    "input": "Publie la 0.3.10 le 07/08 avec 1.500 credits max et garde Node >=22.12",
+    "input": "Write symptoms for doctor: headache 3 days, pain 7/10, medication 1.5 or 1,5 not sure, no diagnosis.",
     "expectedStrategies": ["separate-method-from-result", "clarify-material-ambiguity-only"],
-    "mustPreserve": ["0.3.10", "07/08", "1.500", "Node >=22.12"]
+    "mustPreserve": ["3 days", "7/10", "1.5", "1,5"]
   },
   {
     "id": "scenario-tool-sequence-load-001",
+    "domain": "everyday",
     "risk": "tool-sequence-load",
-    "input": "Open the settings, find the plugin page, check Dyslex.ai, then tell me only what I need to decide.",
+    "input": "Plan my morning: school email, medicine reminder, bus card, lunch, but tell me only first next action.",
     "expectedStrategies": ["reduce-manual-interface-steps", "externalize-current-state"],
-    "mustPreserve": ["Dyslex.ai"]
+    "mustPreserve": []
   },
   {
     "id": "scenario-over-adaptation-001",
+    "domain": "technical",
     "risk": "over-adaptation",
     "input": "I know TypeScript; keep this concise and do not explain what package.json is.",
     "expectedStrategies": ["state-assumptions-explicitly", "use-progressive-disclosure"],

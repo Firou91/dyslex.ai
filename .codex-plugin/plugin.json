@@ -1,7 +1,7 @@
 {
   "name": "dyslex-ai",
-  "version": "0.3.9",
-  "description": "Evidence-aware cognitive accessibility skills plugin for AI agents. Reduces interaction friction without diagnosis claims.",
+  "version": "0.3.10",
+  "description": "General-purpose cognitive accessibility skills for AI agents, designed for any subject or context.",
   "author": {
     "name": "Firou",
     "url": "https://github.com/Firou91"
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Dyslex.ai",
     "shortDescription": "Cognitive clarity for agents",
-    "longDescription": "Dyslex.ai packages evidence-aware cognitive accessibility skills for AI agents. It requires Superpowers to be installed and loaded before use. The skills help agents reconstruct intent from imperfect wording, manage cognitive load, preserve technical tokens, explain errors and diffs, and keep interaction state clear without claiming medical diagnosis or treatment.",
+    "longDescription": "Dyslex.ai packages general-purpose, evidence-aware cognitive accessibility skills for AI agents. The skills are domain-independent: they help agents work with imperfect wording, ambiguity, cognitive load, dense information, important names, numbers, dates, and technical tokens on any subject. It requires Superpowers to be installed and loaded before use, and does not claim medical diagnosis or treatment.",
     "developerName": "Firou",
     "category": "Productivity",
     "capabilities": [
@@ -32,10 +32,13 @@
       "Cognitive Accessibility"
     ],
     "websiteURL": "https://github.com/Firou91/dyslex.ai",
+    "supportURL": "https://github.com/Firou91/dyslex.ai/issues",
+    "privacyPolicyURL": "https://github.com/Firou91/dyslex.ai/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/Firou91/dyslex.ai/blob/main/TERMS.md",
     "defaultPrompt": [
-      "Clarify this messy instruction safely.",
-      "Explain this error and preserve exact tokens.",
-      "Turn this dense task into ordered next steps."
+      "Rewrite this message so it is clear, kind, and easy to read.",
+      "Turn these messy notes into simple steps and ask only what is missing.",
+      "Clarify this confusing instruction before answering."
     ],
     "brandColor": "#2563EB",
     "composerIcon": "./assets/icon.png",

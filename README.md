@@ -1,8 +1,10 @@
 # Dyslex.ai
 
-Dyslex.ai is a cognitive accessibility skills plugin for AI agents.
+Dyslex.ai is a generalist, general-purpose cognitive accessibility skills plugin for AI agents.
 
-It helps agents reduce friction across the human-AI interaction loop: expressing intent, reconstructing meaning from imperfect wording, preserving technical detail, managing cognitive load, and presenting the next action clearly.
+It helps agents reduce friction across the human-AI interaction loop: expressing intent, reconstructing meaning from imperfect wording, preserving important detail, managing cognitive load, and presenting the next action clearly.
+
+Dyslex.ai is domain-independent. Its skills are designed to work on any subject, not only software development, school, administration, work, health-related wording, or personal organization.
 
 Dyslex.ai does not diagnose disability, provide medical advice, or claim medical benefit.
 
@@ -30,7 +32,7 @@ skills/
 src/cognitive/
 ```
 
-When a matching task appears, the agent can use the relevant skill to reduce a specific functional friction. The project maps evidence-informed mechanisms to interaction risks, then to concrete agent behavior.
+When a matching task appears, the agent can use the relevant skill to reduce a specific functional friction on any subject. The project maps evidence-informed mechanisms to interaction risks, then to concrete agent behavior.
 
 ```text
 scientific knowledge
@@ -212,7 +214,7 @@ dyslexai doctor --verbose
 1. Install Superpowers in the target agent.
 2. Install Dyslex.ai as a plugin.
 3. Start a new session so the skills are visible.
-4. Ask normally, including messy text, unclear instructions, raw errors, or long output.
+4. Ask normally, including messy text, unclear instructions, personal notes, forms, raw errors, or long output.
 5. Dyslex.ai detects the relevant accessibility skill.
 6. The skill preserves commands, paths, package names, environment variables, and other technical tokens.
 7. The agent clarifies only material ambiguity before acting.
@@ -222,32 +224,32 @@ dyslexai doctor --verbose
 
 Dyslex.ai currently includes 16 skills, plus a shared cognitive model for evidence, functional dimensions, and adaptation rules.
 
-### Readability And Writing
+### General Interaction Support
+
+- `prompt-clarifier`: ask only the questions that materially change the result.
+- `instruction-decoder`: unpack dense prompts, issues, forms, rules, or task descriptions.
+- `task-sequencer`: break work into ordered steps with dependencies and checks.
+- `decision-comparator`: compare options and provide a clear recommendation when needed.
+- `number-and-date-clarifier`: clarify ambiguous dates, units, versions, decimals, and ranges.
+- `context-reentry`: resume interrupted work after pauses, compaction, or task switching.
+- `documentation-navigator`: identify which docs matter and what is required versus recommended.
+
+### Writing And Comprehension Support
 
 - `accessible-response`: reshape answers into clearer blocks without losing detail.
 - `spelling-and-writing-support`: correct, proofread, or reformulate text while preserving tone.
 - `typo-tolerant-intent`: infer likely intent from typos or malformed wording.
+
+### Specialized Context Support
+
 - `identifier-safety`: protect paths, commands, URLs, package names, variables, hashes, and regexes.
-
-### Debugging
-
-- `error-decoder`: turn raw errors, stack traces, and logs into clear explanations.
-- `terminal-output-reader`: summarize noisy terminal output without hiding failures.
-- `diff-reader`: explain changes, risks, and test needs from diffs or patches.
 - `code-explainer`: explain source code in accessible layers.
+- `diff-reader`: explain changes, risks, and test needs from diffs or patches.
+- `terminal-output-reader`: summarize noisy terminal output without hiding failures.
+- `error-decoder`: turn raw errors, stack traces, and logs into clear explanations.
 
-### Collaboration
+### Meta And Workflow Support
 
-- `instruction-decoder`: unpack dense prompts, issues, specs, or task descriptions.
-- `prompt-clarifier`: ask only the questions that materially change the result.
-- `task-sequencer`: break work into ordered steps with dependencies and checks.
-- `decision-comparator`: compare options and provide a clear recommendation when needed.
-- `number-and-date-clarifier`: clarify ambiguous dates, units, versions, decimals, and ranges.
-
-### Meta And Continuity
-
-- `context-reentry`: resume interrupted work after pauses, compaction, or task switching.
-- `documentation-navigator`: identify which docs matter and what is required versus recommended.
 - `accessible-superpowers`: present Superpowers workflows more accessibly without weakening them.
 
 ## Philosophy
@@ -317,5 +319,7 @@ You can support the project by:
 - [Plugin E2E Publication](docs//plugin-e2e.md)
 - [Compatibility](docs/compatibility/README.md)
 - [Security](docs/security/README.md)
+- [Privacy](PRIVACY.md)
+- [Terms](TERMS.md)
 - [Accessibility](docs/accessibility/README.md)
 - [Publishing](docs/publishing.md)

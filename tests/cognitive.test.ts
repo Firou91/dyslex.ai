@@ -12,6 +12,7 @@ import {
 
 interface InteractionScenario {
   id: string;
+  domain: string;
   risk: string;
   input: string;
   expectedStrategies: string[];
@@ -75,6 +76,7 @@ test("working memory rules externalize state instead of repeating everything", (
 test("interaction scenarios cover the minimum cognitive-risk groups", async () => {
   const scenarios = await readScenarios();
   const risks = new Set(scenarios.map((scenario) => scenario.risk));
+  const domains = new Set(scenarios.map((scenario) => scenario.domain));
   const strategies = new Set<string>(ADAPTATION_RULES.flatMap((rule) => rule.agentStrategy));
 
   assert.ok(risks.has("spelling-variability"));
@@ -84,6 +86,12 @@ test("interaction scenarios cover the minimum cognitive-risk groups", async () =
   assert.ok(risks.has("numeric-ambiguity"));
   assert.ok(risks.has("tool-sequence-load"));
   assert.ok(risks.has("over-adaptation"));
+  assert.ok(domains.has("everyday"));
+  assert.ok(domains.has("administrative"));
+  assert.ok(domains.has("education"));
+  assert.ok(domains.has("work"));
+  assert.ok(domains.has("health"));
+  assert.ok(domains.has("technical"));
 
   for (const scenario of scenarios) {
     assert.ok(scenario.expectedStrategies.every((strategy) => strategies.has(strategy)));

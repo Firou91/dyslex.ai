@@ -76,6 +76,9 @@ if (manifest) {
       manifest.interface.shortDescription.length <= 30,
     "plugin interface.shortDescription must be 30 characters or fewer"
   );
+  for (const field of ["supportURL", "privacyPolicyURL", "termsOfServiceURL"]) {
+    requireString(manifest.interface, field, "plugin interface");
+  }
   validateSquarePng(manifest.interface?.composerIcon, "plugin interface.composerIcon");
   validateSquarePng(manifest.interface?.logo, "plugin interface.logo");
   assert(Array.isArray(manifest.interface?.capabilities), "plugin interface.capabilities must be an array");

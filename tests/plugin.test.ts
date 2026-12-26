@@ -12,9 +12,10 @@ test("Codex plugin manifest is plugin-first and version-aligned", async () => {
   const manifest = await readJson<{
     name: string;
     version: string;
+    description: string;
     license: string;
     skills: string;
-    interface: { displayName: string; shortDescription: string; defaultPrompt: string[] };
+    interface: { displayName: string; shortDescription: string; longDescription: string; defaultPrompt: string[] };
   }>("./.codex-plugin/plugin.json");
 
   assert.equal(manifest.name, "dyslex-ai");
@@ -23,10 +24,17 @@ test("Codex plugin manifest is plugin-first and version-aligned", async () => {
   assert.equal(manifest.skills, "./skills/");
   assert.equal(manifest.interface.displayName, "Dyslex.ai");
   assert.ok(manifest.interface.shortDescription.length <= 30);
+  assert.match(manifest.description, /general-purpose/i);
+  assert.match(manifest.description, /any subject|domain-independent/i);
+  assert.match(manifest.interface.longDescription, /general-purpose|domain-independent/i);
+  assert.match(manifest.interface.longDescription, /any subject|any topic|any context/i);
   assert.ok(manifest.interface.defaultPrompt.length > 0);
   for (const prompt of manifest.interface.defaultPrompt) {
     assert.ok(prompt.length <= 128, prompt);
   }
+  assert.ok(manifest.interface.defaultPrompt.some((prompt) => /\bmessage\b/i.test(prompt)));
+  assert.ok(manifest.interface.defaultPrompt.some((prompt) => /\bnotes\b/i.test(prompt)));
+  assert.ok(manifest.interface.defaultPrompt.some((prompt) => /\binstruction\b/i.test(prompt)));
 });
 
 test("host adapters are plugin-first", async () => {
