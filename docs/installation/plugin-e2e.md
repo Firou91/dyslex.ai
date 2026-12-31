@@ -27,7 +27,7 @@ pnpm build
 Expected result:
 
 - TypeScript passes.
-- 16 skills validate.
+- 17 skills validate.
 - `.codex-plugin/plugin.json` validates.
 - all adapters are `plugin-first`.
 
@@ -65,7 +65,7 @@ Then start a new Codex chat:
 Expected result:
 
 - `Dyslex.ai` appears as an installed plugin.
-- the 16 skills are available in the new chat.
+- the 17 skills are available in the new chat.
 - a deliberately ambiguous prompt triggers the relevant skills before implementation.
 
 ## 4. Host Adapter E2E Matrix

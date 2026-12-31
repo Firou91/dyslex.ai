@@ -45,7 +45,7 @@ Dyslex.ai packages general-purpose, evidence-aware cognitive accessibility skill
 Release notes:
 
 ```text
-Public skills-only submission for Dyslex.ai. The plugin bundles 16 general-purpose cognitive accessibility skills for AI interactions on any subject and requires Superpowers to be installed before use.
+Public skills-only submission for Dyslex.ai. The plugin bundles 17 general-purpose cognitive accessibility skills for AI interactions on any subject and requires Superpowers to be installed before use.
 ```
 
 ## Capabilities

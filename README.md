@@ -44,7 +44,7 @@ scientific knowledge
 
 The goal is not to replace the agent's reasoning or Superpowers workflow. The goal is to make that workflow easier to follow, safer to resume, and harder to misread.
 
-Every skill starts with a Superpowers gate. If Superpowers is missing or uncertain, the agent must stop and ask the user to install Superpowers before applying Dyslex.ai.
+Every skill except the entry skill starts with a Superpowers gate. If Superpowers is missing or uncertain, the agent must stop and ask the user to install Superpowers before applying Dyslex.ai. The entry skill, `using-dyslex-ai`, says once that Superpowers is missing, then still helps.
 
 ## Installation
 
@@ -219,7 +219,11 @@ node dist/src/cli/index.js doctor --verbose
 
 ## What's Inside
 
-Dyslex.ai currently includes 16 skills, plus a shared cognitive model for evidence, functional dimensions, and adaptation rules.
+Dyslex.ai currently includes 17 skills, plus a shared cognitive model for evidence, functional dimensions, and adaptation rules.
+
+### Entry Skill
+
+- `using-dyslex-ai`: spot messages that can mean two opposite things, act when the context settles it, and otherwise ask one question that shows both meanings.
 
 ### General Interaction Support
 

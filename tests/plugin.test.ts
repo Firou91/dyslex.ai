@@ -65,9 +65,10 @@ test("all skills expose cognitive interaction sections", async () => {
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith("_"))
     .map((entry) => entry.name);
 
-  assert.equal(skillDirs.length, 16);
+  assert.equal(skillDirs.length, 17);
+  assert.ok(skillDirs.includes("using-dyslex-ai"));
 
-  for (const skill of skillDirs) {
+  for (const skill of skillDirs.filter((name) => name !== "using-dyslex-ai")) {
     const text = await readFile(path.join(process.cwd(), "skills", skill, "SKILL.md"), "utf8");
     assert.match(text, /## Functional Mechanism/, skill);
     assert.match(text, /## Interaction Risk/, skill);

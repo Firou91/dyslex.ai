@@ -11,7 +11,7 @@ Dyslex.ai is currently a Codex plugin that ships Agent Skills. The package is pu
 Current architecture:
 
 - `.codex-plugin/plugin.json`: plugin manifest and public listing metadata.
-- `skills/`: 16 Agent Skills, each with a Superpowers gate.
+- `skills/`: 17 Agent Skills. All but the entry skill, `using-dyslex-ai`, have a Superpowers gate.
 - `src/readability/`: local helpers for text rewriting, ambiguity detection, terminal summaries, diff summaries, and technical-token protection.
 - `src/profiles/`: preset accessibility profiles (`minimal`, `balanced`, `guided`, `custom`).
 - `src/hosts/` and `adapters/`: host compatibility and static adapter plans.

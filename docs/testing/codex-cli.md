@@ -14,7 +14,7 @@ Codex plugin validation is the primary test path.
 Expected result:
 
 - `.codex-plugin/plugin.json` validates;
-- `skills/` contains 16 valid skills;
+- `skills/` contains 17 valid skills;
 - Codex lists `Dyslex.ai` in `/plugins` after plugin installation;
 - a new Codex chat can invoke the accessibility skills from an ambiguous prompt.
 
@@ -37,7 +37,7 @@ Then start a new Codex chat and check:
 Expected result:
 
 - `Dyslex.ai` appears as installed;
-- the 16 skills are visible or callable;
+- the 17 skills are visible or callable;
 - ambiguous prompts trigger clarification before implementation.
 
 ## Dependency Test

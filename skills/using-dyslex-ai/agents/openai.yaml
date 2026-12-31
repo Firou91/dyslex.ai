@@ -1,0 +1,4 @@
+interface:
+  display_name: "Using Dyslex.ai"
+  short_description: "Read messages with two meanings"
+  default_prompt: "Use $using-dyslex-ai to check whether my message can mean two different things before you act."

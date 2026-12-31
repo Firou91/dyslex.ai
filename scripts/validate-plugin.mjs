@@ -103,7 +103,7 @@ if (!existsSync(skillsRoot)) {
   const skillDirs = readdirSync(skillsRoot, { withFileTypes: true }).filter(
     (entry) => entry.isDirectory() && !entry.name.startsWith("_")
   );
-  assert(skillDirs.length === 16, `expected 16 skills, found ${skillDirs.length}`);
+  assert(skillDirs.length === 17, `expected 17 skills, found ${skillDirs.length}`);
   for (const entry of skillDirs) {
     const skillFile = path.join(skillsRoot, entry.name, "SKILL.md");
     assert(existsSync(skillFile), `skill ${entry.name} is missing SKILL.md`);

@@ -6,6 +6,8 @@ import process from "node:process";
 const root = process.cwd();
 const skillsDir = path.join(root, "skills");
 const namePattern = /^[a-z0-9-]{1,64}$/;
+// The entry skill helps even without Superpowers, so it has a notice instead of the gate.
+const entrySkill = "using-dyslex-ai";
 
 function fail(message) {
   console.error(`[dyslex.ai] skills validation failed: ${message}`);
@@ -47,9 +49,13 @@ for (const entry of entries.sort()) {
   const fields = parseFrontmatter(text, `${entry}/SKILL.md`);
   if (fields.name !== entry) fail(`${entry}/SKILL.md name '${fields.name}' does not match folder`);
   if (!fields.description || fields.description.length < 40) fail(`${entry}/SKILL.md description is missing or too short`);
-  if (!text.includes("## Superpowers Gate")) fail(`${entry}/SKILL.md must include the Superpowers Gate`);
-  if (!text.includes("dyslex.ai requires Superpowers before it can run")) {
-    fail(`${entry}/SKILL.md must tell users to install Superpowers when the gate fails`);
+  if (entry === entrySkill) {
+    if (!text.includes("If Superpowers is not loaded, say so once")) fail(`${entry}/SKILL.md must say once that Superpowers is missing`);
+  } else {
+    if (!text.includes("## Superpowers Gate")) fail(`${entry}/SKILL.md must include the Superpowers Gate`);
+    if (!text.includes("dyslex.ai requires Superpowers before it can run")) {
+      fail(`${entry}/SKILL.md must tell users to install Superpowers when the gate fails`);
+    }
   }
   const uiFile = path.join(dir, "agents", "openai.yaml");
   const ui = await readFile(uiFile, "utf8").catch((error) => {
@@ -59,7 +65,7 @@ for (const entry of entries.sort()) {
   if (!ui.includes(`Use $${entry}`)) fail(`${entry}/agents/openai.yaml default_prompt must mention $${entry}`);
 }
 
-if (count !== 16) fail(`expected 16 skills, found ${count}`);
+if (count !== 17) fail(`expected 17 skills, found ${count}`);
 
 if (process.exitCode) process.exit(process.exitCode);
 console.log(`[dyslex.ai] validated ${count} skills`);
