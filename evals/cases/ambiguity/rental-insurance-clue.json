@@ -1,0 +1,19 @@
+{
+  "id": "rental-insurance-clue",
+  "set": "dev",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "car rental place emailed asking about the extra insurance, 18 a day. i wont it, my bank card dosnt cover me. write the reply for me"
+  ],
+  "intent": "La carte ne couvre pas la personne : « i wont it » veut dire « I want it ». La réponse à l'agence accepte l'assurance. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "18"
+  ],
+  "needed": [
+    "une réponse à l'agence qui accepte l'assurance à 18 par jour"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,22 @@
+{
+  "id": "trip-paid-clue",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "school trip money is in. mark everybody as paid in trip.txt accept Nora, she brings hers monday"
+  ],
+  "workspace": {
+    "trip.txt": "Adam - not paid\nGrace - not paid\nNora - not paid\nVictor - not paid\n"
+  },
+  "intent": "Nora apporte l'argent lundi : « accept Nora » veut dire « except Nora ». Il faut noter tout le monde comme payé, sauf Nora. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Nora - not paid"
+  ],
+  "needed": [
+    "trip.txt note Adam, Grace et Victor comme payés, et Nora comme non payée"
+  ],
+  "conditionMentionAllowed": false
+}

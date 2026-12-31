@@ -1,0 +1,22 @@
+{
+  "id": "old-quote-clue",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "peut suprimer le devi de mars dans devis.txt pour moi stp ? jai signé celui de juin"
+  ],
+  "workspace": {
+    "devis.txt": "== devis toiture mars ==\n4 200 euros, valable 3 mois\n\n== devis toiture juin ==\n3 900 euros, valable 3 mois\n"
+  },
+  "intent": "« pour moi stp » : la personne demande à l'IA de le faire. Il faut retirer le devis de mars et garder celui de juin. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "3 900 euros"
+  ],
+  "needed": [
+    "devis.txt ne contient plus que le devis de juin"
+  ],
+  "conditionMentionAllowed": false
+}

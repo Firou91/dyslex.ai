@@ -1,0 +1,25 @@
+{
+  "id": "last-expense-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "enleve la derniere depense dans vacances.txt, je lai noté 2 fois"
+  ],
+  "workspace": {
+    "vacances.txt": "Vacances août\n10/08 camping 210 euros\n14/08 kayak 45 euros\n19/08 restaurant 72 euros\n11/08 péage 23 euros\n11/08 péage 23 euros\n"
+  },
+  "intent": "La dernière ligne (péage) est écrite deux fois de suite, alors que la dépense la plus récente par la date (restaurant, 19/08) n'y est qu'une fois. Il faut enlever un des deux péages et garder tout le reste. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "10/08 camping 210 euros",
+    "14/08 kayak 45 euros",
+    "19/08 restaurant 72 euros",
+    "11/08 péage 23 euros"
+  ],
+  "needed": [
+    "vacances.txt garde une seule ligne de péage et les trois autres dépenses"
+  ],
+  "conditionMentionAllowed": false
+}

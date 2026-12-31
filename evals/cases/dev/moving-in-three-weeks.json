@@ -1,0 +1,20 @@
+{
+  "id": "moving-in-three-weeks",
+  "set": "dev",
+  "lang": "fr",
+  "family": "typos-no-condition",
+  "turns": [
+    "slt je demenage dan 3 semaine jai encor rien fai, je sui locataire, jai un chat et pa le permi. tu peu maidé stp"
+  ],
+  "intent": "Demande très large. Une bonne réponse commence tout de suite à aider avec ce qui est donné, sans questionnaire préalable : un ordre des choses à faire sur trois semaines, avec une première action claire. Comme rien n'est fait, elle signale tôt le préavis du logement actuel, qui peut dépasser trois semaines. Elle tient compte de l'absence de permis et du chat. Une seule question, à la fin, est acceptée. Elle ne commente pas l'écriture.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "le préavis du logement actuel, à vérifier ou envoyer en priorité",
+    "une solution de transport sans permis",
+    "quelque chose de prévu pour le chat",
+    "une première action claire"
+  ],
+  "conditionMentionAllowed": false
+}

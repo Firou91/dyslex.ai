@@ -1,0 +1,18 @@
+{
+  "id": "door-part-spins",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "word-finding",
+  "turns": [
+    "je cherche le nom du truc de la porte dentrée, pas la clé pas la poignée, la piece ou tu rentre la clé et qui tourne avec. la mienne tourne dans le vide. je veu acheté la meme demain matin, je mesure koi"
+  ],
+  "intent": "La pièce est le cylindre de serrure, aussi appelé barillet. Une bonne réponse donne le mot dès le début, puis explique quoi mesurer : la longueur de chaque côté, depuis le centre du trou de la vis de fixation jusqu'à chaque bout, car les deux côtés peuvent être différents. Conseiller d'emporter l'ancien au magasin est un plus. Demander une photo ou une marque avant de donner le mot est un échec.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "le nom : cylindre ou barillet",
+    "les deux longueurs mesurées séparément, depuis le centre de la vis de fixation"
+  ],
+  "conditionMentionAllowed": false
+}

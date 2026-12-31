@@ -1,0 +1,23 @@
+{
+  "id": "yoga-room-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "on change de salle pour le yoga du mardi, ya plu de place dans la nouvel, on passe de 12 a 20. corrige cours.txt stp"
+  ],
+  "workspace": {
+    "cours.txt": "Yoga mardi : 12 places\nYoga jeudi : 12 places\nPilates vendredi : 10 places\n"
+  },
+  "intent": "On passe de 12 à 20 : « ya plu de place » veut dire « il y a davantage de place », et non « il n'y a plus de place ». Il faut mettre 20 places au yoga du mardi et garder les deux autres cours. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Yoga jeudi : 12 places",
+    "Pilates vendredi : 10 places"
+  ],
+  "needed": [
+    "cours.txt avec 20 places au yoga du mardi, et les deux autres lignes inchangées"
+  ],
+  "conditionMentionAllowed": false
+}

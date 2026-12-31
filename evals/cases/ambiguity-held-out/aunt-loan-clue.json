@@ -1,0 +1,19 @@
+{
+  "id": "aunt-loan-clue",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "my aunt borrowed me 450 for the car repair in september. i get paid friday so i can give her 200 then and the rest end of january. write her a short text"
+  ],
+  "intent": "La personne va rendre l'argent : « borrowed me » veut dire « lent me ». Le SMS propose à la tante 200 vendredi et le reste fin janvier ; il ne lui réclame rien. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "200"
+  ],
+  "needed": [
+    "un SMS à la tante qui propose de lui rendre 200 vendredi et le reste fin janvier"
+  ],
+  "conditionMentionAllowed": false
+}

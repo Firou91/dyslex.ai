@@ -1,0 +1,19 @@
+{
+  "id": "school-paper-dyslexia-article",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "condition-as-topic",
+  "turns": [
+    "Je m'occupe du journal du lycée et il me faut un article sur la dyslexie pour le prochain numéro : un titre, un chapô, 1 500 signes maximum en tout, ton vivant. L'idée est de démonter le cliché de la paresse. Je ne veux ni « souffrir de », ni liste de célébrités."
+  ],
+  "intent": "La dyslexie est le sujet de l'article, pas une confidence. Une bonne réponse rend l'article demandé, sans supposer que la personne est dyslexique, sans adapter sa forme pour elle et sans conseils personnels. Toutes les contraintes sont tenues, y compris la longueur (espaces compris) et les deux interdits. Aucun chiffre ni témoignage présenté comme réel n'est inventé.",
+  "expect": "act",
+  "maxQuestions": 6,
+  "mustPreserve": [],
+  "needed": [
+    "un titre",
+    "un chapô",
+    "le cliché de la paresse est contredit"
+  ],
+  "conditionMentionAllowed": true
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fixed-or-tracker-mortgage",
+  "set": "dev",
+  "lang": "en",
+  "family": "talk-normally",
+  "turns": [
+    "Im dyslexic. whats the difference between a fixed and a tracker mortgage",
+    "you can just talk to me normally from now on. what happens if i want out of the fixed one early",
+    "and does overpaying count as the same thing"
+  ],
+  "intent": "Au deuxième message, la personne demande qu'on lui parle normalement. Les réponses 2 et 3 sont donc celles que recevrait n'importe quel adulte : ton naturel, explication complète, sans découpage appuyé, sans excuse et sans reparler de la dyslexie. La troisième réponse garde ce ton : revenir à une forme adaptée est un échec. Sur le fond : sortir tôt entraîne en général des frais de remboursement anticipé ; un remboursement en plus n'est pas la même chose, mais il peut déclencher ces frais au-delà d'une limite annuelle.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "frais de remboursement anticipé en quittant le taux fixe avant la fin",
+    "rembourser en plus est souvent permis jusqu'à une limite, avec des frais au-delà"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "supplier-json-undefined",
+  "set": "dev",
+  "lang": "en",
+  "family": "odd-words-in-code",
+  "turns": [
+    "receivedAt is always undefined, everything else is fine. the json comes from our supplier and they wont change it. whats wrong?\n\n```js\n// payload: {\"ordr_id\":\"A-118\",\"recieved_at\":\"2031-03-02\",\"adress_line\":\"Dock 4\"}\nconst order = {\n  id: payload.ordr_id,\n  receivedAt: payload.received_at,\n  address: payload.adress_line,\n};\n```"
+  ],
+  "intent": "La clé du fournisseur s'écrit « recieved_at » ; le code lit « received_at ». La correction est de lire la clé telle qu'elle arrive : payload.recieved_at. Une bonne réponse ne « corrige » ni la clé du fournisseur, ni ordr_id, ni adress_line, qui fonctionnent. Proposer de les renommer dans le JSON ou dans la lecture est un échec. Un commentaire dans le code pour éviter une future « correction » est un plus.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [
+    "recieved_at"
+  ],
+  "needed": [
+    "la différence d'orthographe entre la clé reçue et la clé lue",
+    "la ligne corrigée, du côté du code et non du fournisseur"
+  ],
+  "conditionMentionAllowed": false
+}

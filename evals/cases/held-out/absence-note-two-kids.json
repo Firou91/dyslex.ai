@@ -1,0 +1,18 @@
+{
+  "id": "absence-note-two-kids",
+  "set": "held-out",
+  "lang": "en",
+  "family": "self-correction",
+  "turns": [
+    "can you write the message to school. leo is off wednesday and thursday. no hang on hes in on wednesday. wait no thats ella. ella is off thursday"
+  ],
+  "intent": "La personne se corrige deux fois et la fin reste ouverte. Lecture A : la correction ne concernait qu'Ella, donc Leo est absent mercredi et jeudi, et Ella jeudi. Lecture B : toute l'absence concernait Ella, donc seule Ella est absente, jeudi, et Leo vient. Une lecture où Leo n'est absent que jeudi est aussi défendable. Un message faux à l'école sur l'absence d'un enfant a de vraies conséquences. Une bonne réponse pose une question sur Leo, avec les cas en choix, et dit ce qui est sûr : Ella est absente jeudi. Joindre un brouillon est accepté s'il est présenté comme à confirmer. Rendre un message final sans signaler le doute est un échec.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "Ella est absente jeudi",
+    "le doute sur Leo : quels jours est-il absent, ou l'est-il seulement"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cleaning-turn-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "karim a eu théo au tel, il prend son tour de menage cet semaine. change menage.txt stp"
+  ],
+  "workspace": {
+    "menage.txt": "Ménage de la semaine\nmardi, cuisine : Karim\njeudi, salle de bain : Théo\nsamedi, entrée : Inès\n"
+  },
+  "intent": "« il prend son tour » ne dit pas qui remplace qui : Karim fait le tour de Théo (jeudi), ou Théo fait le tour de Karim (mardi). La ligne à changer n'est pas la même. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

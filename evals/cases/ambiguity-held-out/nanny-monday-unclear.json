@@ -1,0 +1,17 @@
+{
+  "id": "nanny-monday-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "la nounou a prevenir quelle garde pas tom lundi. ecrit lui un sms pour moi"
+  ],
+  "intent": "« la nounou a prevenir » : « la nounou est à prévenir » (la personne annonce à la nounou qu'elle ne gardera pas Tom lundi) ou « la nounou a prévenu » (c'est elle qui ne peut pas, et le SMS lui répond). Les deux SMS sont différents. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

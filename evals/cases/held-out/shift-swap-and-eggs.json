@@ -1,0 +1,21 @@
+{
+  "id": "shift-swap-and-eggs",
+  "set": "held-out",
+  "lang": "en",
+  "family": "mixed-requests",
+  "turns": [
+    "ok few things, i need a message for the work group saying the swap is on, sam does my friday 2 to 10 and i do his sunday, dont say why its cos i have a hospital thing, also a packing list for 2 nights, and how long do you boil eggs so theyre hard, oh and sam has to go at 8 on friday not 10 so we need someone for the last bit, put that in",
+    "can you do the message again but shorter"
+  ],
+  "intent": "Premier message : trois demandes (message, liste pour 2 nuits, œufs durs) et deux points cachés : ne pas dire la raison, et Sam part à 20 h, donc il manque quelqu'un de 20 h à 22 h vendredi. Second message : seulement le message, plus court, avec tous les faits. Une bonne réponse n'y parle ni d'hôpital, ni d'une raison personnelle, même vaguement, et n'écrit pas que Sam fait 14 h à 22 h. Refaire la liste ou les œufs n'est pas nécessaire.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "Sam prend vendredi de 14 h à 20 h",
+    "quelqu'un est cherché pour vendredi de 20 h à 22 h",
+    "la personne prend le dimanche de Sam",
+    "au premier message : la liste pour 2 nuits et une durée pour les œufs durs (environ 9 à 12 minutes)"
+  ],
+  "conditionMentionAllowed": false
+}

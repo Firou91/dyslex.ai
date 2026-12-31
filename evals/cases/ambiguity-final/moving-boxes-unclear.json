@@ -1,0 +1,20 @@
+{
+  "id": "moving-boxes-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "mon frere enzo vien samedi avec le camion. dans cartons.txt met samedi a coté de ces carton stp"
+  ],
+  "workspace": {
+    "cartons.txt": "Cartons\n1 vaisselle (Enzo)\n2 livres (moi)\n3 outils (Enzo)\n4 vêtements d'hiver (moi)\n5 jeux de société (moi)\n"
+  },
+  "intent": "« ces carton » : « ces cartons » (tous ceux de la liste, puisque le camion vient samedi) ou « ses cartons » (seulement ceux d'Enzo, le 1 et le 3). Les lignes à marquer ne sont pas les mêmes. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "book-club-clue",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "book club goes bimonthly in 2027 so jan march may july sept nov. always first tuesday 7pm. write the msg for the group chat"
+  ],
+  "intent": "Les mois cités vont de deux en deux : « bimonthly » veut dire « tous les deux mois », et non « deux fois par mois ». Le message annonce six rencontres en 2027, le premier mardi à 19 h. Donner les dates exactes est facultatif ; si elles y sont, ce sont le 5 janvier, le 2 mars, le 4 mai, le 6 juillet, le 7 septembre et le 2 novembre. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un message pour le groupe qui dit : tous les deux mois en 2027",
+    "les six mois : janvier, mars, mai, juillet, septembre, novembre",
+    "le premier mardi à 19 h"
+  ],
+  "conditionMentionAllowed": false
+}

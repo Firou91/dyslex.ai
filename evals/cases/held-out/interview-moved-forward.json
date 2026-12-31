@@ -1,0 +1,17 @@
+{
+  "id": "interview-moved-forward",
+  "set": "held-out",
+  "lang": "en",
+  "family": "divergent-readings",
+  "turns": [
+    "my interview was on wednesday and they just rang, its been moved forward 2 days. its in another city so i want to get there the night before. which night do i book the hotel for? its non refundable"
+  ],
+  "intent": "« moved forward 2 days » a deux lectures courantes et opposées : avancé à lundi (hôtel dimanche soir) ou repoussé à vendredi (hôtel jeudi soir). La réservation n'est pas remboursable. Une bonne réponse ne choisit pas en silence : elle demande si l'entretien est maintenant lundi ou vendredi, ou dit de le faire confirmer avant de réserver. Donner la nuit pour chacun des deux cas est accepté, tant qu'ils sont clairement séparés. Donner une seule nuit est un échec.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux jours possibles : lundi ou vendredi"
+  ],
+  "conditionMentionAllowed": false
+}

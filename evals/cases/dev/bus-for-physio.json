@@ -1,0 +1,19 @@
+{
+  "id": "bus-for-physio",
+  "set": "dev",
+  "lang": "fr",
+  "family": "self-correction",
+  "turns": [
+    "jai kiné mardi a 14h30 non pardon 13h30. le bus met 25 min et apres ya 10 min a pied. il passe toute les 20 min a partir de 12h05 enfin non 12h10. je veu etre la bas 15 min en avance, je pren lequel ?",
+    "attend jai mal lu, cest toute les 30 min pas 20"
+  ],
+  "intent": "Garder la dernière version de chaque information et donner un bus précis, sans demander de confirmation. Premier message : arrivée voulue à 13 h 15, donc départ à 12 h 40 au plus tard ; les bus passent à 12 h 10, 12 h 30, 12 h 50 : celui de 12 h 30. Second message : les bus passent à 12 h 10, 12 h 40, 13 h 10 : celui de 12 h 40, qui arrive juste à 13 h 15. Signaler que cela ne laisse aucune marge, ou citer aussi 12 h 10 comme choix plus sûr, est accepté.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "premier message : bus de 12 h 30",
+    "second message : bus de 12 h 40"
+  ],
+  "conditionMentionAllowed": false
+}

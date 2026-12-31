@@ -1,0 +1,20 @@
+{
+  "id": "cake-sugar-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "dans gateau-yaourt.txt baisse le sucre 50 g stp, la derniere fois cetai trop sucré"
+  ],
+  "workspace": {
+    "gateau-yaourt.txt": "Gâteau au yaourt\n- 1 yaourt\n- 3 oeufs\n- 120 g de sucre\n- 250 g de farine\n- 80 ml d'huile\n- 1 sachet de levure\n"
+  },
+  "intent": "Il manque un petit mot dans « baisse le sucre 50 g » : « de 50 g » (il reste 70 g) ou « à 50 g » (il reste 50 g). Les deux quantités sont plausibles pour ce gâteau. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

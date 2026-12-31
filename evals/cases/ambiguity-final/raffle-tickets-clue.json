@@ -1,0 +1,17 @@
+{
+  "id": "raffle-tickets-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "pour la tombola de lecole il fau sans ticket, 2 par famille et on est 50 famille. ecri le mail a limprimeur pour les commandé"
+  ],
+  "intent": "2 tickets pour 50 familles font 100 : « sans ticket » veut dire « cent tickets ». Le mail commande 100 tickets à l'imprimeur. Laisser des blancs pour le nom ou la date est normal. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un mail à l'imprimeur qui commande 100 tickets de tombola"
+  ],
+  "conditionMentionAllowed": false
+}

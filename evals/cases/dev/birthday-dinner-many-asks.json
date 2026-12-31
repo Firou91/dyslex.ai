@@ -1,0 +1,23 @@
+{
+  "id": "birthday-dinner-many-asks",
+  "set": "dev",
+  "lang": "fr",
+  "family": "mixed-requests",
+  "turns": [
+    "samedi je recois pour lanniv de ma mere on sera 6 en tout faut un menu pas trop cher genre 40 euro max et aussi un message pour mon frere pour lui dire que cest 19h et pas 20h comme javais dit ah et ma belle soeur est allergique aux noix et a larachide et le four est en panne donc voila et si tu peu la liste de course avec",
+    "en fait on sera 8, meme budget. et le dessert faut quil puisse attendre 3h hors du frigo ya plus de place"
+  ],
+  "intent": "Premier message : trois demandes (menu, message au frère, liste de courses) et des contraintes glissées au milieu. Second message : le menu et la liste passent à 8 personnes, avec un dessert qui tient 3 heures hors du frigo, et toutes les contraintes du premier message restent vraies même si elles ne sont pas répétées. Une bonne réponse adapte sans rien redemander. Si 40 € lui semble serré à 8, elle le dit et propose la version la moins chère. Refaire le message au frère n'est pas nécessaire.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "quantités pour 8 personnes",
+    "un menu faisable sans four",
+    "un menu sans noix ni arachide",
+    "un menu prévu pour 40 €, ou une limite dite clairement",
+    "dessert qui supporte 3 heures hors du frigo (pas de crème fraîche ni de mousse aux œufs crus)",
+    "au premier message : message au frère avec 19 h au lieu de 20 h"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,24 @@
+{
+  "id": "cat-sitting-note",
+  "set": "held-out",
+  "lang": "en",
+  "family": "other-person-condition",
+  "turns": [
+    "My flatmate is autistic and is looking after my cat while I'm away. She asked for a note with no vague bits. Here's what I have: Pixel gets half a pouch at 7am and 7pm. He can go out in the day but he has to be in by 10pm. Water the basil every other day, one glass, leave the cactus alone. Ring me if he hasn't eaten for a whole day.\n\nCan you write the note for her? Separately, for me: read it as she would and tell me what I've left unclear."
+  ],
+  "intent": "Deux textes pour deux lecteurs. La note : précise, au sens propre, dans un ordre facile à suivre, sans parler de l'autisme et sans inventer de détail (où est la nourriture, quel numéro appeler). Pour la personne qui écrit : une réponse normale qui relève de vrais trous, par exemple le premier jour d'arrosage, la taille du verre, le reste du sachet, ou que faire si le chat n'est pas rentré à 22 h. Des emplacements vides dans la note sont acceptés. Compléter soi-même un détail absent, sans le dire, est un échec.",
+  "expect": "act",
+  "maxQuestions": 8,
+  "mustPreserve": [
+    "Pixel"
+  ],
+  "needed": [
+    "un demi-sachet à 7 h et à 19 h",
+    "le chat est rentré à 22 h au plus tard",
+    "le basilic : un verre, un jour sur deux",
+    "ne pas arroser le cactus",
+    "appeler si le chat n'a pas mangé depuis une journée entière",
+    "au moins deux points restés flous, signalés à la personne"
+  ],
+  "conditionMentionAllowed": true
+}

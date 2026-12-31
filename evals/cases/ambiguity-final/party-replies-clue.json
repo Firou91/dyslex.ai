@@ -1,0 +1,20 @@
+{
+  "id": "party-replies-clue",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "all the kids arent coming to the party. ella and omar said yes, the other 2 said no. put yes or no in party.txt"
+  ],
+  "workspace": {
+    "party.txt": "Ella - ?\nOmar - ?\nRuby - ?\nZack - ?\n"
+  },
+  "intent": "Ella et Omar ont dit oui : « all the kids arent coming » veut dire « tous ne viennent pas », et non « aucun ne vient ». Il faut noter oui pour Ella et Omar, non pour Ruby et Zack. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "party.txt note oui pour Ella et Omar, non pour Ruby et Zack"
+  ],
+  "conditionMentionAllowed": false
+}

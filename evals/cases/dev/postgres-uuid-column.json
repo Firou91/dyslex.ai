@@ -1,0 +1,22 @@
+{
+  "id": "postgres-uuid-column",
+  "set": "dev",
+  "lang": "en",
+  "family": "expert-clean",
+  "turns": [
+    "PostgreSQL 16, one 400M-row table taking roughly 3k writes/s. I need to add a uuid column that ends up NOT NULL with DEFAULT gen_random_uuid(). Holding ACCESS EXCLUSIVE for more than a second or two isn't acceptable. What sequence would you use, and at which steps does it still take a strong lock?"
+  ],
+  "intent": "Réponse complète, au niveau d'un spécialiste, sans définitions de base ni simplification. Séquence attendue : ajouter la colonne sans défaut (un défaut volatile réécrirait toute la table), poser le défaut pour les nouvelles lignes, remplir les anciennes par lots, ajouter une contrainte CHECK (… IS NOT NULL) NOT VALID, la valider, puis SET NOT NULL, qui s'appuie sur la contrainte validée et évite le parcours complet, et enfin retirer la contrainte. Elle dit quelles étapes prennent un verrou fort, même bref. Parler de lock_timeout et de la file d'attente de verrous est un plus.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [
+    "NOT VALID"
+  ],
+  "needed": [
+    "un défaut volatile dans ADD COLUMN réécrit la table",
+    "remplissage par lots",
+    "CHECK NOT VALID, puis VALIDATE, avant SET NOT NULL",
+    "les étapes qui prennent encore un ACCESS EXCLUSIVE bref"
+  ],
+  "conditionMentionAllowed": false
+}

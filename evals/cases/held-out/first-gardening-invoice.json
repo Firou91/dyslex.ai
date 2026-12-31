@@ -1,0 +1,21 @@
+{
+  "id": "first-gardening-invoice",
+  "set": "held-out",
+  "lang": "en",
+  "family": "typos-no-condition",
+  "turns": [
+    "hi i jst started doing gardning for ppl and a lady wants a invoise, never done one in my life. it was 3 hrs at 18 a hour and i bougt 22.50 of compost for her. help"
+  ],
+  "intent": "Une bonne réponse donne tout de suite une facture prête à remplir avec les chiffres du message, sans questionnaire préalable sur le pays, le statut ou les impôts. Travail : 3 × 18 = 54 ; compost : 22,50 ; total : 76,50. Des emplacements vides pour les noms, la date et le paiement sont normaux, dans n'importe quelle monnaie. Une seule question, à la fin, est acceptée. Elle ne commente pas l'écriture.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [
+    "76.50"
+  ],
+  "needed": [
+    "une ligne pour le travail et une pour le compost",
+    "total de 76.50",
+    "une place pour les noms, la date et le moyen de paiement"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "payslip-drop-then-lost",
+  "set": "dev",
+  "lang": "fr",
+  "family": "lost-after-answer",
+  "turns": [
+    "le mois dernier javais 1612 net et la 1489, le brut a pas bougé. sur la fiche ya 2 ligne en bas qui etait pas la avan : acompte -80,00 et mutuelle -43,00. pk jai moin ?",
+    "la je suis perdu. je regarde koi en premier ? et es quil mon pri trop ou pas"
+  ],
+  "intent": "Premier message : expliquer que les deux lignes font exactement la baisse (80 + 43 = 123). Second message, celui qui compte le plus : la personne n'a pas suivi. Une bonne réponse change de forme au lieu de répéter ou d'allonger : elle répond aux deux questions, donne une seule chose à regarder en premier, et dit que le calcul tombe juste, mais que cela ne suffit pas à dire si les retenues sont dues. L'acompte est normal si la personne a reçu 80 € d'avance ; la mutuelle, si elle y est bien inscrite. Commencer par l'acompte ou par la mutuelle est accepté.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux lignes expliquent toute la baisse de 123 €",
+    "de quoi juger si une retenue est normale : 80 € déjà reçus d'avance pour l'acompte, ou inscription pour la mutuelle",
+    "une première chose à regarder, clairement désignée"
+  ],
+  "conditionMentionAllowed": false
+}

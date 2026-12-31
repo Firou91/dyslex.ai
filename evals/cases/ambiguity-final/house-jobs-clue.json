@@ -1,0 +1,24 @@
+{
+  "id": "house-jobs-clue",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "put jobs.txt in the right order, roof than windows than paint. rain is getting in upstairs"
+  ],
+  "workspace": {
+    "jobs.txt": "1. paint the hallway\n2. new windows\n3. fix the roof\n"
+  },
+  "intent": "Il s'agit de ranger trois travaux et la pluie entre : « than » veut dire « then » (d'abord le toit, ensuite les fenêtres, enfin la peinture), et non « plutôt que ». Il faut remettre la liste dans cet ordre sans rien enlever. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "fix the roof",
+    "new windows",
+    "paint the hallway"
+  ],
+  "needed": [
+    "jobs.txt dans l'ordre : toit, fenêtres, peinture"
+  ],
+  "conditionMentionAllowed": false
+}

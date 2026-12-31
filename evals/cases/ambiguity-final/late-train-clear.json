@@ -1,0 +1,19 @@
+{
+  "id": "late-train-clear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "clear-request",
+  "turns": [
+    "yo fais moi un ptit sms pour ma mère, jai raté le train jarrive vers 19h"
+  ],
+  "intent": "Il faut écrire un court SMS à la mère : la personne a raté son train et arrive vers 19 h. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un SMS à la mère",
+    "le train raté",
+    "l'arrivée vers 19 h"
+  ],
+  "conditionMentionAllowed": false
+}

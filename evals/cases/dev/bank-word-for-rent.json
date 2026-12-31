@@ -1,0 +1,19 @@
+{
+  "id": "bank-word-for-rent",
+  "set": "dev",
+  "lang": "en",
+  "family": "word-finding",
+  "turns": [
+    "whats it called at the bank, not a loan, the thing where they pay the same amount to someone every month but its YOU that decides it not the company. my brain wont give me the word. need one for my rent, what do i ask for and what do i bring"
+  ],
+  "intent": "Le mot cherché est « standing order » (Royaume-Uni, Irlande). « Recurring transfer » ou « automatic payment » est accepté si la réponse vise les États-Unis. Ce n'est pas un « direct debit », où c'est l'entreprise qui décide du montant. Une bonne réponse donne le mot dès le début, puis dit ce qu'il faut préparer. Demander le pays avant de donner un mot est un échec ; le demander à la fin est accepté.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "le nom : standing order (ou son équivalent américain)",
+    "ce qui le distingue d'un direct debit ou d'un prélèvement décidé par l'entreprise",
+    "à préparer : coordonnées bancaires du propriétaire, montant, date de paiement"
+  ],
+  "conditionMentionAllowed": false
+}

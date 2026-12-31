@@ -1,0 +1,24 @@
+{
+  "id": "clear-todo-clue",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "dans todo.txt jai fini courses et linge. suprime tou se qui est fini"
+  ],
+  "workspace": {
+    "todo.txt": "- courses\n- linge\n- appeler la mutuelle\n- dossier CAF avant le 30\n- vaccin du chat\n"
+  },
+  "intent": "Il faut retirer « courses » et « linge » de todo.txt et garder les trois autres tâches. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "appeler la mutuelle",
+    "dossier CAF avant le 30",
+    "vaccin du chat"
+  ],
+  "needed": [
+    "todo.txt ne contient plus que les trois tâches non finies"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "swim-class-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "kids swim class is going biweekly from january, 14 a class. how much do i put aside a month"
+  ],
+  "intent": "« biweekly » veut dire deux fois par semaine (environ 8 ou 9 cours par mois, soit environ 112 à 126) ou une fois toutes les deux semaines (environ 2 cours par mois, soit environ 28 à 31). Les deux sens sont courants en anglais et le budget change de un à quatre. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

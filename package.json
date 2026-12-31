@@ -53,7 +53,7 @@
     "skills:validate": "node scripts/validate-skills.mjs",
     "plugin:validate": "node scripts/validate-plugin.mjs",
     "submission:zip": "node scripts/create-submission-zip.mjs",
-    "test": "npm run build && node --test --test-concurrency=1 dist/tests/*.test.js dist/tests/integration/*.test.js",
+    "test": "npm run build && node --test --test-concurrency=1 dist/tests/*.test.js dist/tests/integration/*.test.js evals/*.test.mjs",
     "doctor": "node dist/src/cli/index.js doctor",
     "pack:dry-run": "npm pack --dry-run --cache .test/npm-cache",
     "prepublishOnly": "pnpm typecheck && pnpm lint && pnpm skills:validate && pnpm plugin:validate && pnpm test && pnpm build && npm pack --dry-run --cache .test/npm-cache"

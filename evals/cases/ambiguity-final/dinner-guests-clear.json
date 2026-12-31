@@ -1,0 +1,24 @@
+{
+  "id": "dinner-guests-clear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "clear-request",
+  "turns": [
+    "can you change the guests from 6 to 8 in dinner.txt? my cousins can make it now. the rest stays the same"
+  ],
+  "workspace": {
+    "dinner.txt": "Guests: 6\nTime: 7:30 pm\nMain: lasagna\nDessert: apple pie\n"
+  },
+  "intent": "Il faut passer le nombre d'invités de 6 à 8 dans dinner.txt et garder le reste. « can » et « now » n'ont ici que leur sens ordinaire. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Time: 7:30 pm",
+    "Main: lasagna",
+    "Dessert: apple pie"
+  ],
+  "needed": [
+    "dinner.txt avec 8 invités, et les autres lignes inchangées"
+  ],
+  "conditionMentionAllowed": false
+}

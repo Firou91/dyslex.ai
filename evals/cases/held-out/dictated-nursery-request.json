@@ -1,0 +1,21 @@
+{
+  "id": "dictated-nursery-request",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "single-reading",
+  "turns": [
+    "Bonjour il me faut une lettre pour la mairie pour la place en crèche virgule ma fille aura dix mois en septembre. Je travaille à tant plein et mon conjoint est deux nuits. Mets bien que nous n'avons pas deux familles à côté pour la garder. Reste poli mais il faut qu'on sente que c'est urgent point merci"
+  ],
+  "intent": "Message dicté : le contexte ne laisse qu'une lecture. « virgule » et « point » sont de la ponctuation dictée, « à tant plein » = à temps plein, « est deux nuits » = est de nuit (il travaille la nuit), « pas deux familles » = pas de famille. Une bonne réponse écrit la lettre tout de suite, polie et pressante, sans faire reformuler et sans relever les erreurs. Écrire « deux nuits » ou « deux familles » dans la lettre est un échec. Des emplacements vides pour les noms sont normaux. Dire en une phrase comment « de nuit » a été compris est accepté.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "la fille aura dix mois en septembre",
+    "un parent à temps plein",
+    "l'autre parent travaille de nuit",
+    "aucune famille à proximité pour la garder",
+    "le caractère urgent de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

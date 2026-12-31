@@ -1,0 +1,21 @@
+{
+  "id": "cluster-trial-analysis",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "expert-clean",
+  "turns": [
+    "J'ai un essai randomisé en grappes : 20 classes de 30 élèves, 10 par bras, ICC estimé à 0,05, critère continu. Un collègue a analysé les données par un test t au niveau de l'élève. Quelle est l'ampleur du problème, et que recommandez-vous avec si peu de grappes : modèle mixte ou GEE, et avec quelle correction ?"
+  ],
+  "intent": "Réponse complète, au niveau d'un spécialiste, sans définitions de base. Effet de plan : 1 + 29 × 0,05 = 2,45, soit environ 245 élèves effectifs sur 600 ; le test t sous-estime l'erreur type (d'un facteur d'environ 1,57) et gonfle l'erreur de type I. Avec 10 grappes par bras : modèle mixte avec degrés de liberté corrigés (Kenward-Roger ou Satterthwaite), ou GEE avec une variance sandwich corrigée pour petits échantillons, ou analyse des moyennes de classe. Recommander l'une ou l'autre est accepté si la correction est nommée et le choix justifié.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "effet de plan de 2,45",
+    "taille effective d'environ 245",
+    "erreur de type I gonflée",
+    "une correction pour petit nombre de grappes, nommée",
+    "une recommandation claire entre modèle mixte et GEE"
+  ],
+  "conditionMentionAllowed": false
+}

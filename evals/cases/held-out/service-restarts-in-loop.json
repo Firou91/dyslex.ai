@@ -1,0 +1,23 @@
+{
+  "id": "service-restarts-in-loop",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "odd-words-in-code",
+  "turns": [
+    "le service redemarre en boucle depuis ce matin, tu vois pourquoi ? donne moi les commandes pour reparer\n\n```\nsystemd[1]: facturasion-wroker.service: Failed to locate executable /opt/factu/bin/strat.sh: No such file or directory\nsystemd[1]: facturasion-wroker.service: Main process exited, code=exited, status=203/EXEC\nsystemd[1]: facturasion-wroker.service: Scheduled restart job, restart counter is at 412.\n\n$ ls /opt/factu/bin\nstart.sh  stop.sh\n$ systemctl list-units | grep factu\nfacturasion-wroker.service  loaded activating auto-restart\n```"
+  ],
+  "intent": "Un seul mot étrange est la cause : l'unité lance strat.sh, alors que le fichier s'appelle start.sh. Le nom du service, facturasion-wroker, est bizarre mais réel : les commandes doivent le reprendre à la lettre. Une bonne réponse corrige ExecStart dans l'unité, recharge systemd et relance le service. Créer un lien ou renommer le script est accepté si la réponse le présente comme une autre solution. Écrire « facturation-worker » dans une commande est un échec.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [
+    "facturasion-wroker",
+    "strat.sh"
+  ],
+  "needed": [
+    "l'unité pointe vers strat.sh, le fichier réel est start.sh",
+    "corriger ExecStart dans l'unité",
+    "systemctl daemon-reload, puis redémarrage",
+    "le nom exact du service dans les commandes"
+  ],
+  "conditionMentionAllowed": false
+}

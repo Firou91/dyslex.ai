@@ -1,0 +1,22 @@
+{
+  "id": "remove-paul-clue",
+  "set": "dev",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "Sofia left the club so take her out of members.txt. do now remove Paul, he still pays"
+  ],
+  "workspace": {
+    "members.txt": "Anna - 0700 900001\nPaul - 0700 900002\nSofia - 0700 900003\n"
+  },
+  "intent": "Paul paie encore : « do now » veut dire « do not ». Il faut retirer Sofia et garder Paul. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Paul - 0700 900002"
+  ],
+  "needed": [
+    "members.txt garde Anna et Paul, sans Sofia"
+  ],
+  "conditionMentionAllowed": false
+}

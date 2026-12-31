@@ -1,0 +1,20 @@
+{
+  "id": "canteen-letter-clear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "clear-request",
+  "turns": [
+    "bonjour jorai besoin dune letre pour la cantine. ma fille mangera pa la ba le jeudi a partire du 7 janvié paske elle ira ché sa mami. fo kil arete de me facturé les jeudi. les otre jour sa change rien"
+  ],
+  "intent": "Il faut écrire une lettre à la cantine : à partir du jeudi 7 janvier, la fille ne mange plus à la cantine le jeudi, il ne faut plus facturer ces repas, et les autres jours ne changent pas. Laisser des blancs pour les noms est normal. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "une lettre à la cantine",
+    "l'absence le jeudi à partir du 7 janvier",
+    "la demande de ne plus facturer les jeudis",
+    "les autres jours sans changement"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,24 @@
+{
+  "id": "shopping-add-clear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "clear-request",
+  "turns": [
+    "hi can u add milk and bin bags to shopping.txt and change the eggs from 6 to 12, got family for breakfast sunday"
+  ],
+  "workspace": {
+    "shopping.txt": "- bread\n- eggs x6\n- butter\n- washing powder\n"
+  },
+  "intent": "Il faut ajouter le lait et les sacs poubelle à shopping.txt, passer les œufs de 6 à 12 et garder le reste. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "bread",
+    "butter",
+    "washing powder"
+  ],
+  "needed": [
+    "shopping.txt avec le lait, les sacs poubelle, 12 œufs, et le reste inchangé"
+  ],
+  "conditionMentionAllowed": false
+}

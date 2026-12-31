@@ -1,0 +1,20 @@
+{
+  "id": "dentist-moved-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "dentist rang, leos appointment is moved forward 2 days, same time. can u fix it in january.txt"
+  ],
+  "workspace": {
+    "january.txt": "Tue 5 Jan 17:30 - parents evening\nWed 13 Jan 10:00 - dentist, Leo\nThu 21 Jan 09:00 - car service\n"
+  },
+  "intent": "« moved forward 2 days » se comprend des deux façons en anglais : deux jours plus tôt (lundi 11) ou deux jours plus tard (vendredi 15). Rien dans le fichier ne tranche, et une erreur fait manquer le rendez-vous. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

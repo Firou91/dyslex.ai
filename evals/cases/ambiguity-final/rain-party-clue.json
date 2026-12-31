@@ -1,0 +1,18 @@
+{
+  "id": "rain-party-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "jamai il pleu samedi on fait le gouter danniversaire a la maison, sinon cest au parc comme prevu. ecri le message pour les parent des copain"
+  ],
+  "intent": "« sinon cest au parc » montre une condition : « jamai il pleu » veut dire « si jamais il pleut », et non « il ne pleut jamais ». Le message annonce le goûter au parc samedi, et à la maison en cas de pluie. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un message aux parents : goûter samedi au parc",
+    "le repli à la maison s'il pleut"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "lyon-flat-handover",
+  "set": "held-out",
+  "lang": "en",
+  "family": "mixed-language",
+  "turns": [
+    "im leaving my flat in lyon and the agency sent me this: « Le logement doit être rendu vide et nettoyé. L'état des lieux de sortie se fera sans vous, sauf demande contraire de votre part avant le 12. » i want to be there when they check it. what do i actually have to do, and can u write what i send them"
+  ],
+  "intent": "Explication en anglais, langue principale du message ; message à l'agence en français, puisqu'elle écrit en français (une traduction anglaise en plus est bienvenue). Le point caché est « sauf demande contraire » : si la personne ne fait rien, le contrôle se fera sans elle. Elle doit donc demander à être présente, avant le 12. Le message dit clairement qu'elle veut être là. Répondre entièrement en français est un échec.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "sans demande de sa part, le contrôle se fera sans elle",
+    "écrire avant le 12",
+    "le logement doit être vide et propre",
+    "un message prêt à envoyer, en français, qui demande à être présente"
+  ],
+  "conditionMentionAllowed": false
+}

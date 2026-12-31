@@ -1,0 +1,18 @@
+{
+  "id": "boiler-again-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "la chaudiere marche encore, le chauffagiste a changé une piece se matin. elle etait en panne depui samedi. ecri un sms au proprio pour lui dire"
+  ],
+  "intent": "La chaudière était en panne et vient d'être réparée : « marche encore » veut dire « remarche », et non « n'a jamais cessé de marcher ». Le SMS annonce au propriétaire que c'est réparé. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un SMS au propriétaire qui dit que la chaudière remarche",
+    "la pièce changée ce matin par le chauffagiste"
+  ],
+  "conditionMentionAllowed": false
+}

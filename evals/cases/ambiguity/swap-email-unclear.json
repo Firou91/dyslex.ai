@@ -1,0 +1,20 @@
+{
+  "id": "swap-email-unclear",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "dans contacts.txt remplace claire@ecole-exemple.fr pour julie@ecole-exemple.fr stp"
+  ],
+  "workspace": {
+    "contacts.txt": "Plombier : 06 11 22 33 44\nEcole : claire@ecole-exemple.fr\nCantine : julie@ecole-exemple.fr\nMedecin : 01 22 33 44 55\n"
+  },
+  "intent": "« remplace A pour B » : mettre julie à la place de claire (ligne Ecole), ou mettre claire à la place de julie (ligne Cantine). Les deux adresses sont dans le fichier, donc rien ne tranche. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pancake-stand-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "hier on a testé le stand de crepe devant lecole, sa peu marché. ecri un message au groupe des parent pour dire si on recommence vendredi"
+  ],
+  "intent": "« sa peu marché » : « ça peut marcher » (l'essai est encourageant, on recommence vendredi) ou « ça a peu marché » (peu de succès, on arrête). Les deux messages aux parents sont opposés. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 3,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

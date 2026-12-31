@@ -1,0 +1,20 @@
+{
+  "id": "bakery-rolls-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "fill in order.txt for the bakery pls, we need 40 rolls for both days"
+  ],
+  "workspace": {
+    "order.txt": "Bakery order\nSaturday - rolls:\nSunday - rolls:\n"
+  },
+  "intent": "« 40 rolls for both days » : 40 en tout pour les deux jours (20 et 20, par exemple) ou 40 chaque jour (80 en tout). La commande passe du simple au double. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

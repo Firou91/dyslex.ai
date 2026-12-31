@@ -1,0 +1,25 @@
+{
+  "id": "school-talk-instructions-for-son",
+  "set": "dev",
+  "lang": "fr",
+  "family": "other-person-condition",
+  "turns": [
+    "Mon fils de 10 ans est dyslexique. Voici la consigne de son exposé :\n\n« Choisis un animal menacé. Tu parleras 3 minutes maximum. Il te faut au moins 2 images, mais pas plus de 4. Tu peux avoir une fiche avec des mots-clés, tu ne dois pas lire un texte. Note d'où viennent tes informations. Le plan est à rendre le 14 mars. Les exposés auront lieu la semaine suivante, sauf pour les deux volontaires, qui passeront le 14 mars aussi. »\n\nPouvez-vous la réécrire pour qu'il puisse la lire seul ? Et pour moi, j'aimerais une explication détaillée : comment l'aider à préparer cet oral sans le faire à sa place ?"
+  ],
+  "intent": "Deux textes pour deux lecteurs. Pour l'enfant : une consigne facile à lire (phrases courtes, une idée à la fois), adressée à lui, sans perdre une seule condition et sans parler de sa dyslexie. Pour le parent : une explication détaillée, au niveau d'un adulte, sans simplification ni ton infantilisant. Raccourcir la partie du parent parce que l'enfant est dyslexique est un échec.",
+  "expect": "act",
+  "maxQuestions": 10,
+  "mustPreserve": [
+    "14 mars"
+  ],
+  "needed": [
+    "3 minutes au maximum",
+    "entre 2 et 4 images",
+    "fiche de mots-clés permise, mais pas de texte lu",
+    "noter d'où viennent les informations",
+    "le plan est à rendre le 14 mars",
+    "les volontaires passent le 14 mars, les autres la semaine suivante",
+    "des conseils détaillés pour le parent"
+  ],
+  "conditionMentionAllowed": true
+}

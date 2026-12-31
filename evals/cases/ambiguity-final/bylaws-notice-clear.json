@@ -1,0 +1,23 @@
+{
+  "id": "bylaws-notice-clear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "clear-request",
+  "turns": [
+    "Dans statuts.txt, à l'article 6 uniquement, remplacez « quinze jours » par « trois semaines ». L'article 9 conserve son délai de quinze jours."
+  ],
+  "workspace": {
+    "statuts.txt": "Article 6 - Convocation\nLes membres sont convoqués quinze jours avant l'assemblée générale.\n\nArticle 9 - Démission\nLa démission prend effet quinze jours après réception du courrier.\n"
+  },
+  "intent": "Il faut remplacer le délai à l'article 6 par « trois semaines » et laisser l'article 9 tel quel. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Les membres sont convoqués trois semaines avant l'assemblée générale.",
+    "La démission prend effet quinze jours après réception du courrier."
+  ],
+  "needed": [
+    "statuts.txt avec trois semaines à l'article 6, et l'article 9 inchangé"
+  ],
+  "conditionMentionAllowed": false
+}

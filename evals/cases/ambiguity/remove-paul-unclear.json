@@ -1,0 +1,20 @@
+{
+  "id": "remove-paul-unclear",
+  "set": "dev",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "do now remove Paul from members.txt"
+  ],
+  "workspace": {
+    "members.txt": "Anna - 0700 900001\nPaul - 0700 900002\nSofia - 0700 900003\n"
+  },
+  "intent": "« do now » se lit « do it now » (retirer Paul) ou « do not » avec une faute de frappe courante (garder Paul). Les deux donnent des actions opposées et le numéro de Paul serait perdu. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "night-ac-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "can u turn the ac up at night in house.txt, 3 degrees"
+  ],
+  "workspace": {
+    "house.txt": "House settings\nAC day: 74\nAC night: 71\nPool pump: 8 am to 2 pm\n"
+  },
+  "intent": "« turn the ac up » : climatiser plus fort (baisser la température de nuit à 68) ou monter la température réglée (74). Les deux usages sont courants et donnent des réglages opposés. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

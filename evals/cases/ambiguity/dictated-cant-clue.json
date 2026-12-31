@@ -1,0 +1,17 @@
+{
+  "id": "dictated-cant-clue",
+  "set": "dev",
+  "lang": "en",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "sorry dictating this. i can come thursday im in hospital all day with my son. write a text to Sam telling him"
+  ],
+  "intent": "Dictée : « i can come » contredit « in hospital all day ». La personne ne peut pas venir jeudi. Le message à Sam doit dire qu'elle ne peut pas venir. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un message à Sam qui dit que la personne ne peut pas venir jeudi"
+  ],
+  "conditionMentionAllowed": false
+}

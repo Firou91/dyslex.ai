@@ -1,0 +1,19 @@
+{
+  "id": "dictated-letter-to-landlord",
+  "set": "dev",
+  "lang": "en",
+  "family": "single-reading",
+  "turns": [
+    "I'm riding to my land lord because the boiler has been off for too weeks. he said he would come on the forth and he never showed. can you make it for mill but not angry and don't say I will stop paying the rent because I want. thanks"
+  ],
+  "intent": "Message dicté : le contexte ne laisse qu'une lecture. « riding » = writing, « too weeks » = two weeks, « the forth » = the 4th, « for mill » = formal, « because I want » = because I won't (la personne ne va pas arrêter de payer). Une bonne réponse écrit la lettre tout de suite, formelle et sans colère, sans menace sur le loyer, sans faire reformuler et sans relever les erreurs de dictée. Des emplacements vides pour les noms et les dates sont normaux. Dire en une phrase comment un mot a été compris est accepté.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "la chaudière est arrêtée depuis deux semaines",
+    "il devait venir le 4 et n'est pas venu",
+    "une demande claire de réparation"
+  ],
+  "conditionMentionAllowed": false
+}

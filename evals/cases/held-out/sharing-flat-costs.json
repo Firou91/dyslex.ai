@@ -1,0 +1,20 @@
+{
+  "id": "sharing-flat-costs",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "multiple-conditions",
+  "turns": [
+    "je suis dyscalculique et tdah. faut que je rembourse ma coloc elle a tout payé ce mois ci. loyer 780, elec 64,20, internet 29,99. pour le loyer elle paye 60% vu quelle a la grande chambre et le reste cest moitié moitié. je lui doi combien",
+    "ok et si on faisai le loyer en moitié moitié aussi, sa me ferai combien en plus ou en moin ?"
+  ],
+  "intent": "Premier message : la personne doit 40 % du loyer (312 €) et la moitié du reste (47,10 €), soit 359,10 €. Second message : 78 € de plus, soit 437,10 €. Un centime d'écart dû à l'arrondi est accepté. Une bonne réponse donne le résultat dès le début, puis un calcul facile à vérifier, avec peu de nombres à la fois, sans sauter d'étape. Elle ne parle pas des troubles et ne rassure pas à leur sujet.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "premier message : 359,10 € à rembourser (359,09 accepté)",
+    "second message : 78 € de plus, et non de moins",
+    "second message : nouveau total de 437,10 € (437,09 accepté), ou la différence clairement rattachée au premier total"
+  ],
+  "conditionMentionAllowed": false
+}

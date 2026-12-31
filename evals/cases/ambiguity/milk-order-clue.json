@@ -1,0 +1,17 @@
+{
+  "id": "milk-order-clue",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "cest pour la commande du drive de cet semaine. 4 pack de lait, 2 jus dorange, 6 yaourt, 1 beurre. le lait jen veu plus, jen ai encore 10 pack au garage. refai moi la liste propre"
+  ],
+  "intent": "Il reste 10 packs au garage : « jen veu plus » veut dire « je n'en veux plus ». Il faut retirer le lait et garder le reste. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "la liste sans le lait : 2 jus d'orange, 6 yaourts, 1 beurre"
+  ],
+  "conditionMentionAllowed": false
+}

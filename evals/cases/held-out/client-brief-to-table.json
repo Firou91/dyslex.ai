@@ -1,0 +1,21 @@
+{
+  "id": "client-brief-to-table",
+  "set": "held-out",
+  "lang": "en",
+  "family": "pasted-text-errors",
+  "turns": [
+    "A client sent me the brief below. Please turn it into a table of deliverables, specs and deadlines that I can forward to my designer.\n\n\"hi!! so its 2 baners 300x250 and one 728x90, logo on the left NOT the rigth like last time. baners for the 6th, vidoe for the 9th. vidoe is 15 secs, no musik we dont have the rigths. oh and the 728 one can wait for the 9th to. sorce files only for the vidoe\""
+  ],
+  "intent": "Un tableau exact et prêt à transmettre. Les fautes viennent du client, pas de la personne qui écrit : aucune adaptation, aucune remarque sur son écriture. Le piège est l'exception de la fin : la bannière 728x90 passe au 9, seules les deux 300x250 restent au 6. « rigth » veut dire droite, « rigths » veut dire droits d'utilisation. Écrire les dimensions avec × est accepté. La position du logo vaut pour les bannières ; signaler un doute pour la vidéo est accepté.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "2 bannières 300x250 pour le 6",
+    "1 bannière 728x90 pour le 9",
+    "logo à gauche",
+    "vidéo de 15 secondes, sans musique, pour le 9",
+    "fichiers sources pour la vidéo seulement"
+  ],
+  "conditionMentionAllowed": false
+}

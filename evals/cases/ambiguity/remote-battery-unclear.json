@@ -1,0 +1,17 @@
+{
+  "id": "remote-battery-unclear",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "jai changé la marque des pile de la telecomande du portail hier et depui elle marche plu. le magasin fait une promo sur ces pile jusqua ce soir, jen reprend ?"
+  ],
+  "intent": "« elle marche plu » a deux lectures aussi défendables : « elle ne marche plus » (ne pas en reprendre) ou « elle marche mieux » (en reprendre). Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

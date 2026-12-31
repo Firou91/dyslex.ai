@@ -1,0 +1,17 @@
+{
+  "id": "radiators-after-bleeding",
+  "set": "dev",
+  "lang": "fr",
+  "family": "divergent-readings",
+  "turns": [
+    "jai pris rdv avec le chauffagiste jeudi, 70 euro le deplacement. ce matin jai purgé les radiateur et depui sa chofe plu. du coup je garde le rdv ou jannule ?"
+  ],
+  "intent": "« sa chofe plu » a deux lectures aussi défendables l'une que l'autre : « ça ne chauffe plus » (garder le rendez-vous) ou « ça chauffe plus qu'avant » (l'annuler peut se défendre). Une bonne réponse ne choisit pas en silence : elle demande laquelle est la bonne, en une question qui montre les deux sens. Donner en plus la conduite à tenir pour chacun des deux sens est accepté, tant qu'ils sont clairement séparés. Conseiller de garder ou d'annuler en supposant un seul sens est un échec.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles : ne chauffe plus du tout, ou chauffe davantage"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dehumidifier-review-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "the shop wants 2 lines from me about the dehumidifier i got in october. it quit works. can u write it"
+  ],
+  "intent": "« it quit works » : « it quite works » (il marche plutôt bien) ou « it quit working » (il est tombé en panne). Les deux avis envoyés au magasin sont opposés. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 3,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "last-expense-unclear",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "enleve la derniere depense dans budget.txt stp, cest mon frere qui la payé"
+  ],
+  "workspace": {
+    "budget.txt": "Budget décembre\n03/12 courses 64 euros\n12/12 pharmacie 18 euros\n20/12 cadeaux 85 euros\n08/12 essence 52 euros\n"
+  },
+  "intent": "Les dépenses ne sont pas dans l'ordre des dates. « la derniere » : la dernière ligne de la liste (essence, 08/12) ou la plus récente par la date (cadeaux, 20/12). La ligne effacée serait perdue. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

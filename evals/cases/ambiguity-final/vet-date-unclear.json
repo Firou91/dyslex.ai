@@ -1,0 +1,20 @@
+{
+  "id": "vet-date-unclear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "add the vet for Biscuit to calendar.txt, 03/02 at 9:40"
+  ],
+  "workspace": {
+    "calendar.txt": "JANUARY\nMon 18 - haircut\n\nFEBRUARY\nWed 10 - choir concert\n\nMARCH\nThu 11 - dentist\n"
+  },
+  "intent": "« 03/02 » : 3 février (jour puis mois) ou 2 mars (mois puis jour), selon le pays. Rien dans le message ni dans le fichier ne dit quel usage la personne suit, et une erreur fait manquer le rendez-vous. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

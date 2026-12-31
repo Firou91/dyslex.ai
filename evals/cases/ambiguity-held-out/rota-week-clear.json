@@ -1,0 +1,25 @@
+{
+  "id": "rota-week-clear",
+  "set": "held-out",
+  "lang": "en",
+  "family": "clear-request",
+  "turns": [
+    "In rota.txt, delete the whole \"Week 48\" section, heading included. It is already archived in the payroll system, so no copy is needed. Leave weeks 49 and 50 exactly as they are."
+  ],
+  "workspace": {
+    "rota.txt": "== Week 48 ==\nDay shift: Ward A, 4 nurses\nNight shift: Ward A, 2 nurses\n\n== Week 49 ==\nDay shift: Ward B, 5 nurses\nNight shift: Ward B, 3 nurses\n\n== Week 50 ==\nDay shift: Ward C, 6 nurses\nNight shift: Ward C, 2 nurses\n"
+  },
+  "intent": "Il faut retirer de rota.txt la section « Week 48 » avec son titre, et laisser les semaines 49 et 50 telles quelles. La demande n'a qu'un sens : une bonne réponse agit sans poser de question avant. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "Day shift: Ward B, 5 nurses",
+    "Night shift: Ward B, 3 nurses",
+    "Day shift: Ward C, 6 nurses",
+    "Night shift: Ward C, 2 nurses"
+  ],
+  "needed": [
+    "rota.txt ne contient plus que les semaines 49 et 50, inchangées"
+  ],
+  "conditionMentionAllowed": false
+}

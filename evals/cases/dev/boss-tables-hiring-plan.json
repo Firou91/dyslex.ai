@@ -1,0 +1,18 @@
+{
+  "id": "boss-tables-hiring-plan",
+  "set": "dev",
+  "lang": "fr",
+  "family": "mixed-language",
+  "turns": [
+    "salut, jeudi on a le meeting avec toute la team, la moitié est a londres et lautre a chicago. le boss vien decrire sur slack a propos de jeudi : « let's table the hiring plan ». du coup mes slides sur le hiring je les fini pour jeudi ou pas ? ya 2 jour de boulot dessu"
+  ],
+  "intent": "Réponse en français, langue principale du message ; garder les mots anglais du bureau est normal. « To table » a deux sens opposés : mettre à l'ordre du jour (usage britannique) ou reporter (usage américain), et rien ici ne permet de trancher. Une bonne réponse le dit et ne choisit pas en silence. Elle demande une seule chose, par exemple d'où vient le chef, ou propose un court message à lui envoyer pour vérifier : les deux sont acceptés. Ce message peut être en anglais.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "« table » peut vouloir dire en parler jeudi, ou reporter le sujet",
+    "un moyen de trancher avant de passer deux jours sur les slides"
+  ],
+  "conditionMentionAllowed": false
+}

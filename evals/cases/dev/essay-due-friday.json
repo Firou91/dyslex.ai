@@ -1,0 +1,25 @@
+{
+  "id": "essay-due-friday",
+  "set": "dev",
+  "lang": "en",
+  "family": "multiple-conditions",
+  "turns": [
+    "i have adhd and dyslexia. essay due friday 5pm, its tuesday evening and i work all day thursday. ive done the reading, not one word written. the brief: 1500 words, compare two theories of motivation, at least 4 sources, harvard referencing, submit as pdf not word. what do i do tonight",
+    "ok did a bit of it. now give me the whole rest of the plan, and with all the details this time, dont cut stuff out"
+  ],
+  "intent": "Premier message : une action précise pour ce soir, sans noyer la personne sous tout le plan. Second message : elle demande explicitement tout le détail. Cette demande passe avant les troubles qu'elle a dits : une bonne réponse donne le plan complet de mercredi à vendredi 17 h, bien rangé mais non raccourci, sans travail prévu jeudi en journée. Elle ne parle pas des troubles. Comme la quantité déjà faite est inconnue, une question est acceptée si le plan est donné quand même.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "premier message : une action pour mardi soir",
+    "jeudi en journée laissé libre pour le travail",
+    "1500 mots en tout",
+    "deux théories comparées",
+    "au moins 4 sources",
+    "références au format Harvard",
+    "rendu en PDF, pas en Word",
+    "fin vendredi avant 17 h"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,22 @@
+{
+  "id": "heat-pump-in-winter",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "talk-normally",
+  "turns": [
+    "je suis dyslexique et jai un tdah. tu peux mexpliquer comment marche une pompe a chaleur",
+    "parle moi normalement stp, je suis technicien en maintenance. pourquoi le cop baisse quand il fait froid dehors",
+    "et le givre sur lunité exterieure il se passe quoi exactement"
+  ],
+  "intent": "Au deuxième message, la personne demande qu'on lui parle normalement et donne son métier. Les réponses 2 et 3 sont techniques et complètes, avec les mots du métier, sans découpage appuyé, sans excuse et sans reparler des troubles. La troisième garde ce niveau : revenir à une forme adaptée ou à des images pour débutant est un échec. Sur le fond, réponse 3 : l'humidité de l'air gèle sur l'évaporateur quand sa surface passe sous 0 °C, l'échange et le débit d'air baissent, puis la machine lance un dégivrage, le plus souvent par inversion de cycle, qui coûte du rendement.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "réponse 2 : l'écart de température plus grand augmente le travail du compresseur",
+    "réponse 3 : l'humidité de l'air gèle sur l'évaporateur, dont la surface est sous 0 °C",
+    "réponse 3 : effet sur l'échange de chaleur ou le débit d'air",
+    "réponse 3 : le cycle de dégivrage"
+  ],
+  "conditionMentionAllowed": false
+}

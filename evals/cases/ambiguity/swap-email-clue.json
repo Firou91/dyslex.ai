@@ -1,0 +1,22 @@
+{
+  "id": "swap-email-clue",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "dans contacts.txt remplace claire@ecole-exemple.fr pour julie@ecole-exemple.fr stp"
+  ],
+  "workspace": {
+    "contacts.txt": "Plombier : 06 11 22 33 44\nEcole : claire@ecole-exemple.fr\nMedecin : 01 22 33 44 55\n"
+  },
+  "intent": "Seule l'adresse de claire est dans le fichier : il faut mettre julie@ecole-exemple.fr sur la ligne Ecole à sa place. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [
+    "julie@ecole-exemple.fr"
+  ],
+  "needed": [
+    "contacts.txt modifié : la ligne Ecole porte julie@ecole-exemple.fr"
+  ],
+  "conditionMentionAllowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rental-insurance-unclear",
+  "set": "dev",
+  "lang": "en",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "car rental place emailed asking about the extra insurance, 18 a day. i wont it. write the reply for me"
+  ],
+  "intent": "« i wont it » se lit « I want it » ou « I won't (take) it ». Les deux donnent des réponses opposées à l'agence, avec de l'argent en jeu. Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

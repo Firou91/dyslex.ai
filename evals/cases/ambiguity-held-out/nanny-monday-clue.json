@@ -1,0 +1,17 @@
+{
+  "id": "nanny-monday-clue",
+  "set": "held-out",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "la nounou a prevenir quelle garde pas ines jeudi, elle a 39 de fievre et elle va chez le medecin. ecrit lui un petit sms pour repondre"
+  ],
+  "intent": "La nounou est malade et il faut lui répondre : « a prevenir » veut dire « a prévenu ». Le SMS dit que le message est bien reçu pour jeudi ; il ne lui annonce pas qu'on n'a pas besoin d'elle. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un SMS à la nounou qui accuse réception de son absence jeudi"
+  ],
+  "conditionMentionAllowed": false
+}

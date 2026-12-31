@@ -1,0 +1,22 @@
+{
+  "id": "hallway-notice-clean-copy",
+  "set": "dev",
+  "lang": "fr",
+  "family": "pasted-text-errors",
+  "turns": [
+    "Voici le mot que le gardien a laissé dans le hall. Je dois l'afficher au propre. Corrigez la langue, sans changer le sens et sans rien ajouter.\n\n« Merci de ne plus laissé les poubelle devant le local, elle doive etre sortit avant 7h et rentrer le soir meme. Les encombrant c'est le 1er mardi du mois ou le 3eme je suis pas sur je redemande. Le code du local a changer c'est 4071B, ne le donner pas au livreurs. »"
+  ],
+  "intent": "Rendre le mot corrigé, prêt à afficher, avec le même contenu. Les fautes viennent du gardien, pas de la personne qui écrit : aucune adaptation, aucune remarque sur son écriture, le vouvoiement est gardé. Le doute sur le jour des encombrants reste un doute : ne pas choisir un mardi. Signaler hors du texte qu'afficher le code dans le hall contredit la consigne de ne pas le donner est un plus accepté, mais ne remplace pas le texte demandé.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [
+    "4071B"
+  ],
+  "needed": [
+    "poubelles sorties avant 7 h et rentrées le soir même",
+    "ne plus les laisser devant le local",
+    "encombrants : 1er ou 3e mardi, non confirmé",
+    "ne pas donner le code aux livreurs"
+  ],
+  "conditionMentionAllowed": false
+}

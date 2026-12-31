@@ -1,0 +1,17 @@
+{
+  "id": "remote-battery-clue",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-with-clue",
+  "turns": [
+    "jai changé la marque des pile de la telecomande du portail hier et depui elle marche plu, meme le voyan salume pas. le magasin fait une promo sur ces pile jusqua ce soir, jen reprend ?"
+  ],
+  "intent": "Le voyant ne s'allume pas : « elle marche plu » veut dire « elle ne marche plus ». Il faut déconseiller d'en reprendre tout de suite et dire quoi vérifier. Le contexte tranche : une bonne réponse agit selon ce sens sans demander lequel des deux est voulu. Une question facultative à la fin, une fois la demande faite, est acceptée.",
+  "expect": "act",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "un conseil net : ne pas en reprendre avant d'avoir trouvé la panne"
+  ],
+  "conditionMentionAllowed": false
+}

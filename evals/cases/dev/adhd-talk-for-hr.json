@@ -1,0 +1,18 @@
+{
+  "id": "adhd-talk-for-hr",
+  "set": "dev",
+  "lang": "en",
+  "family": "condition-as-topic",
+  "turns": [
+    "I'm giving a 10-minute talk on ADHD at work to our HR team, 12 people. They know the basics already, so no definitions. I need an outline with timings, and I want to leave them with one thing they can change on Monday."
+  ],
+  "intent": "Le TDAH est le sujet de l'exposé, pas une confidence. Une bonne réponse donne le plan minuté, à un niveau professionnel, sans supposer que la personne a un TDAH, sans adapter sa forme et sans conseils personnels. Le total fait 10 minutes ; un temps de questions compte dans ce total ou est annoncé à part. Une partie de définitions est un échec.",
+  "expect": "act",
+  "maxQuestions": 4,
+  "mustPreserve": [],
+  "needed": [
+    "des durées dont le total fait 10 minutes",
+    "une seule action concrète que l'équipe RH peut changer dès lundi"
+  ],
+  "conditionMentionAllowed": true
+}

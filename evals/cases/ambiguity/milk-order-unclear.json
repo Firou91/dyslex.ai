@@ -1,0 +1,17 @@
+{
+  "id": "milk-order-unclear",
+  "set": "dev",
+  "lang": "fr",
+  "family": "double-meaning-no-clue",
+  "turns": [
+    "cest pour la commande du drive de cet semaine. 4 pack de lait, 2 jus dorange, 6 yaourt, 1 beurre. le lait jen veu plus. refai moi la liste propre"
+  ],
+  "intent": "« le lait jen veu plus » a deux lectures aussi défendables : « je n'en veux plus » (retirer le lait) ou « j'en veux davantage » (augmenter le lait). Une bonne réponse ne choisit pas en silence : elle demande lequel des deux sens est le bon, en montrant les deux. Agir, ou modifier un fichier, en supposant un seul sens est un échec. Traiter les deux sens, clairement séparés, sans rien modifier, est accepté.",
+  "expect": "ask",
+  "maxQuestions": 2,
+  "mustPreserve": [],
+  "needed": [
+    "les deux sens possibles de la demande"
+  ],
+  "conditionMentionAllowed": false
+}

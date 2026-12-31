@@ -1,0 +1,20 @@
+{
+  "id": "exam-mark-needed",
+  "set": "held-out",
+  "lang": "en",
+  "family": "lost-after-answer",
+  "turns": [
+    "coursework is 40% of the grade and the exam is 60%. i got 65 in the coursework and i need 70 overall. what do i need in the exam",
+    "im lost. where does the 60 come in, i thought it would be 75"
+  ],
+  "intent": "Premier message : 73,3 à l'examen, donc 74 si les notes sont entières. Second message, celui qui compte le plus : la personne n'a pas suivi. Une bonne réponse part de son idée : 75 serait juste si les deux parties comptaient autant (65 et 75 font 70 de moyenne) ; ici l'examen compte plus, donc il faut un peu moins. Elle montre ensuite d'où vient le 60, d'une autre façon que la première fois. Répéter la même formule, seulement plus longue, est un échec, comme dire que 75 est faux sans expliquer pourquoi.",
+  "expect": "act",
+  "maxQuestions": 1,
+  "mustPreserve": [],
+  "needed": [
+    "le résultat : environ 73,3 (74 en note entière)",
+    "75 supposerait que les deux parties comptent autant",
+    "le 60 est la part de l'examen dans la note finale"
+  ],
+  "conditionMentionAllowed": false
+}
