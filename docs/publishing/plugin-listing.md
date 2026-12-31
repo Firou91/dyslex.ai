@@ -91,13 +91,13 @@ https://github.com/Firou91/dyslex.ai/issues
 Privacy policy:
 
 ```text
-https://github.com/Firou91/dyslex.ai/blob/main/PRIVACY.md
+https://firou.fr/projects/dyslex-ai/privacy?utm_source=openai-plugin
 ```
 
 Terms:
 
 ```text
-https://github.com/Firou91/dyslex.ai/blob/main/TERMS.md
+https://firou.fr/projects/dyslex-ai/terms?utm_source=openai-plugin
 ```
 
 ## Visual Identity

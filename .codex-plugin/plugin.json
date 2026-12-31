@@ -33,8 +33,8 @@
     ],
     "websiteURL": "https://github.com/Firou91/dyslex.ai",
     "supportURL": "https://github.com/Firou91/dyslex.ai/issues",
-    "privacyPolicyURL": "https://github.com/Firou91/dyslex.ai/blob/main/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/Firou91/dyslex.ai/blob/main/TERMS.md",
+    "privacyPolicyURL": "https://firou.fr/projects/dyslex-ai/privacy?utm_source=openai-plugin",
+    "termsOfServiceURL": "https://firou.fr/projects/dyslex-ai/terms?utm_source=openai-plugin",
     "defaultPrompt": [
       "Rewrite this message so it is clear, kind, and easy to read.",
       "Turn these messy notes into simple steps and ask only what is missing.",
