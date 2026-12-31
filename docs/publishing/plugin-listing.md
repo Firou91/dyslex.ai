@@ -16,12 +16,6 @@ Technical plugin name:
 dyslex-ai
 ```
 
-npm package:
-
-```text
-@firou91/dyslex.ai
-```
-
 Developer name:
 
 ```text

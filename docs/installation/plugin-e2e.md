@@ -92,27 +92,11 @@ For each host, verify:
 - the skills catalog path is valid;
 - user config mutations are backed up or manually approved.
 
-## 5. npm Publication
+## 5. npm
 
-Recommended route:
-
-```bash
-git tag v<version>
-git push origin v<version>
-```
-
-GitHub Actions publishes with trusted publishing and provenance.
-
-After release:
-
-```bash
-npm view @firou91/dyslex.ai version
-npm audit signatures
-```
+The npm package is no longer updated: its last version is 0.3.9. Version tags do not publish anything.
 
 ## 6. Plugin Marketplace Publication
-
-npm publication does not automatically make the plugin visible in Codex or any other agent marketplace.
 
 For Codex, publish or register the plugin in the target marketplace. The plugin artifact must include:
 
@@ -126,9 +110,9 @@ For other agents, use the host-specific marketplace or plugin channel documented
 From a clean project:
 
 ```bash
-npm install @firou91/dyslex.ai
-npx dyslexai doctor --verbose
-npx dyslexai compatibility
+codex plugin marketplace add Firou91/dyslex.ai
+codex plugin add dyslex-ai@dyslexai
+codex plugin list
 ```
 
 Then verify each target agent:

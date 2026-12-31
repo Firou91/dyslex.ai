@@ -22,14 +22,16 @@ If you use a local checkout for testing, keep it outside the `dyslex.ai` source 
 
 ## 2. Verify Superpowers
 
+From a clone of this repository, after `pnpm install` and `pnpm build`:
+
 ```bash
-npx -y @firou91/dyslex.ai doctor --verbose
+node dist/src/cli/index.js doctor --verbose
 ```
 
 With an explicit path:
 
 ```bash
-DYSLEXAI_SUPERPOWERS_PATH="C:\path\to\superpowers" npx -y @firou91/dyslex.ai doctor --verbose
+DYSLEXAI_SUPERPOWERS_PATH="C:\path\to\superpowers" node dist/src/cli/index.js doctor --verbose
 ```
 
 Expected result:
@@ -43,7 +45,14 @@ Expected result:
 Primary path:
 
 ```bash
-codex plugin add dyslex-ai@<configured-marketplace>
+codex plugin add dyslex-ai@openai-curated
+```
+
+Fallback, straight from the GitHub repository:
+
+```bash
+codex plugin marketplace add Firou91/dyslex.ai
+codex plugin add dyslex-ai@dyslexai
 ```
 
 During local development, install from a local marketplace or plugin source that points to this repository as the plugin root.
@@ -76,13 +85,13 @@ Expected result:
 Check the dependency:
 
 ```bash
-npx -y @firou91/dyslex.ai dependency status
+node dist/src/cli/index.js dependency status
 ```
 
 Check diagnostics:
 
 ```bash
-npx -y @firou91/dyslex.ai doctor --verbose
+node dist/src/cli/index.js doctor --verbose
 ```
 
 Common failures:

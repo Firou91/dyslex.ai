@@ -45,7 +45,7 @@ Expected result:
 Command:
 
 ```bash
-npx -y @firou91/dyslex.ai doctor --verbose
+node dist/src/cli/index.js doctor --verbose
 ```
 
 Expected result with Superpowers installed:

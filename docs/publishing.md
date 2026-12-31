@@ -4,20 +4,11 @@ Do not publish until the owner explicitly approves.
 
 ## Prerequisites
 
-- Confirm npm package name.
 - Confirm GitHub repository URL.
 - Confirm plugin name and marketplace namespace.
 - Ensure the repository is public.
-- Ensure npm account or trusted publishing is configured.
-- Do not store npm tokens in the repository.
 
 ## Names
-
-Package name:
-
-```text
-@firou91/dyslex.ai
-```
 
 Plugin name:
 
@@ -36,50 +27,16 @@ pnpm plugin:validate
 pnpm test
 pnpm build
 npm pack --dry-run
-npm pack
-npm publish --dry-run --access public
+pnpm submission:zip
 ```
 
-## npm Publication
+## npm
 
-Manual publication, after approval:
+The npm package is no longer updated: its last version is 0.3.9. Users install from the OpenAI plugin directory or from this repository.
 
-```bash
-npm publish --access public --provenance
-```
-
-Recommended CI publication:
-
-- publish only from a version tag;
-- require protected GitHub environment approval;
-- use npm trusted publishing or OIDC provenance;
-- verify tag matches `package.json.version`;
-- verify `package.json.version` is strictly greater than the latest version already published to npm.
-
-The release workflow supports two npm authentication modes:
-
-- `trusted-publisher`: default. Uses npm Trusted Publishing and provenance.
-- `npm-token`: fallback. Uses the `NPM_TOKEN` repository secret and publishes with `--provenance=false`.
-
-For tag-triggered releases, set the repository variable when a fallback is required:
-
-```text
-NPM_PUBLISH_AUTH_MODE=npm-token
-```
-
-For manual releases, use the workflow dispatch `npm-auth-mode` input.
-
-Required secret for token fallback:
-
-```text
-NPM_TOKEN
-```
-
-Use `npm-token` only when Trusted Publishing is unavailable. Prefer `trusted-publisher` for normal releases.
+Version tags do not publish anything. The release workflow stays available for a manual run only, should npm be needed again.
 
 ## Plugin Publication
-
-npm publication does not automatically make the plugin visible in Codex or any other agent marketplace.
 
 For Codex, publish or register the plugin through the configured plugin marketplace. The plugin artifact must include:
 
@@ -90,13 +47,7 @@ For Codex, publish or register the plugin through the configured plugin marketpl
 
 For other agents, use each agent's plugin marketplace or documented local plugin installation path. If no marketplace exists, ship a static adapter install plan and document the manual installation.
 
-## GitHub Actions Requirements
-
-For npm provenance:
-
-- configure npm trusted publisher for the repository;
-- use `id-token: write`;
-- run publication from a protected release environment.
+## Plugin Requirements
 
 For plugin publication:
 
@@ -112,7 +63,7 @@ If a validation fails:
 1. stop publication;
 2. record the command, exit code, and output;
 3. fix the issue in source;
-4. rebuild and repack;
-5. repeat dry-runs before publishing.
+4. rebuild the submission ZIP;
+5. repeat the validation before publishing.
 
-Superpowers remains external and is not bundled in the npm package.
+Superpowers remains external and is not bundled in the plugin.

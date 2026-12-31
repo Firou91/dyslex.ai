@@ -1,9 +1,7 @@
 name: Release
 
+# npm is no longer a distribution channel: manual runs only, so a version tag publishes nothing.
 on:
-  push:
-    tags:
-      - "v*.*.*"
   workflow_dispatch:
     inputs:
       npm-auth-mode:

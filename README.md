@@ -68,10 +68,11 @@ CLI install, when available from the configured marketplace:
 codex plugin add dyslex-ai@openai-curated
 ```
 
-Fallback if Dyslex.ai is not visible in the public plugin directory yet:
+Fallback if Dyslex.ai is not visible in the public plugin directory, straight from this repository:
 
 ```bash
-codex plugin add dyslex-ai@npm:@firou91/dyslex.ai
+codex plugin marketplace add Firou91/dyslex.ai
+codex plugin add dyslex-ai@dyslexai
 ```
 
 Start a new Codex session after installation so the skills are loaded.
@@ -195,18 +196,14 @@ Generate the Dyslex.ai adapter plan:
 dyslexai install --host pi
 ``` -->
 
-### Local Package
+### From Source
 
-The npm package is published as:
-
-```bash
-npm install @firou91/dyslex.ai
-```
-
-The CLI command is:
+The npm package `@firou91/dyslex.ai` is no longer updated. To run the diagnostic command, use a clone of this repository:
 
 ```bash
-dyslexai doctor --verbose
+pnpm install
+pnpm build
+node dist/src/cli/index.js doctor --verbose
 ```
 
 ## The Basic Workflow
